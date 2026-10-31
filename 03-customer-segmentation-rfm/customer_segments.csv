@@ -1,0 +1,2501 @@
+CustomerID,Recency,Frequency,Monetary,cluster,segment
+0,3,6,16791.01870241286,2,Regulars - loyalty programme
+1,3,1,1845.4033692910618,3,New customers - onboarding offers
+2,34,4,15267.23763371169,2,Regulars - loyalty programme
+3,28,1,2666.184863795603,3,New customers - onboarding offers
+4,15,2,5280.5373220141955,3,New customers - onboarding offers
+5,53,7,20569.707979744155,2,Regulars - loyalty programme
+6,248,4,9595.737004925872,1,At risk / lost - win-back campaign
+7,6,1,1466.8553999944352,3,New customers - onboarding offers
+8,20,7,20633.22415643404,2,Regulars - loyalty programme
+9,53,11,27634.046847569192,2,Regulars - loyalty programme
+10,8,8,23290.1801679001,2,Regulars - loyalty programme
+11,10,29,132204.6950245738,0,Champions - reward & upsell
+12,10,2,5858.96680115717,3,New customers - onboarding offers
+13,15,7,18372.878218829537,2,Regulars - loyalty programme
+14,3,36,182987.1447762096,0,Champions - reward & upsell
+15,9,6,13593.62595880177,2,Regulars - loyalty programme
+16,7,9,17017.012373592603,2,Regulars - loyalty programme
+17,287,5,16685.15012109837,1,At risk / lost - win-back campaign
+18,2,18,94226.48106668916,0,Champions - reward & upsell
+19,10,6,155056.82348079636,0,Champions - reward & upsell
+20,245,5,11043.545097050219,1,At risk / lost - win-back campaign
+21,6,24,111449.17789627073,0,Champions - reward & upsell
+22,25,11,337999.61603672086,0,Champions - reward & upsell
+23,13,2,2863.5106317806485,3,New customers - onboarding offers
+24,8,4,8092.718005645652,3,New customers - onboarding offers
+25,16,8,19341.12948471924,2,Regulars - loyalty programme
+26,9,2,13119.71197623533,3,New customers - onboarding offers
+27,28,10,26586.861123456125,2,Regulars - loyalty programme
+28,50,5,9218.631587014454,2,Regulars - loyalty programme
+29,35,1,2235.8608233747213,3,New customers - onboarding offers
+30,241,5,25094.216009064545,1,At risk / lost - win-back campaign
+31,254,3,8724.108681567734,1,At risk / lost - win-back campaign
+32,11,24,98595.91563569564,0,Champions - reward & upsell
+33,218,3,6621.723241915848,1,At risk / lost - win-back campaign
+34,261,2,9377.732059108379,1,At risk / lost - win-back campaign
+35,3,2,4379.7813382727,3,New customers - onboarding offers
+36,239,5,15791.367269878121,1,At risk / lost - win-back campaign
+37,4,1,1754.3305644606626,3,New customers - onboarding offers
+38,19,31,134175.30848552534,0,Champions - reward & upsell
+39,47,7,21402.388106076764,2,Regulars - loyalty programme
+40,5,1,3851.0891283940623,3,New customers - onboarding offers
+41,23,1,2003.6159065553566,3,New customers - onboarding offers
+42,32,7,20660.278277730118,2,Regulars - loyalty programme
+43,22,8,22309.573917007918,2,Regulars - loyalty programme
+44,5,5,12757.766723401346,2,Regulars - loyalty programme
+45,3,17,85813.34635048237,0,Champions - reward & upsell
+46,101,6,19525.541861851634,2,Regulars - loyalty programme
+47,32,10,26911.47949156574,2,Regulars - loyalty programme
+48,26,1,1554.9945771482178,3,New customers - onboarding offers
+49,142,4,14812.794165586192,1,At risk / lost - win-back campaign
+50,21,30,133524.7355674803,0,Champions - reward & upsell
+51,257,5,14720.150606215042,1,At risk / lost - win-back campaign
+52,15,7,19203.88959951816,2,Regulars - loyalty programme
+53,7,36,162048.92904482438,0,Champions - reward & upsell
+54,97,9,22290.10461220814,2,Regulars - loyalty programme
+55,220,5,19598.701372949778,1,At risk / lost - win-back campaign
+56,222,3,13737.81693468929,1,At risk / lost - win-back campaign
+57,353,1,1587.9000871053813,1,At risk / lost - win-back campaign
+58,1,5,10483.390173095375,3,New customers - onboarding offers
+59,42,5,16022.996592033498,2,Regulars - loyalty programme
+60,19,4,9446.591757204693,2,Regulars - loyalty programme
+61,21,2,7260.326086683372,3,New customers - onboarding offers
+62,34,6,16198.826628289738,2,Regulars - loyalty programme
+63,9,39,159376.88180838115,0,Champions - reward & upsell
+64,1,9,280340.8300868021,0,Champions - reward & upsell
+65,307,3,12962.258488080413,1,At risk / lost - win-back campaign
+66,3,33,136299.59167575336,0,Champions - reward & upsell
+67,15,7,14684.035037439748,2,Regulars - loyalty programme
+68,295,2,5507.628210734252,1,At risk / lost - win-back campaign
+69,219,3,6864.824756282755,1,At risk / lost - win-back campaign
+70,6,2,4617.989578358112,3,New customers - onboarding offers
+71,221,5,12796.319521714038,1,At risk / lost - win-back campaign
+72,339,3,8035.811631189166,1,At risk / lost - win-back campaign
+73,23,37,158182.0255837046,0,Champions - reward & upsell
+74,6,17,55983.30127005537,0,Champions - reward & upsell
+75,21,8,25599.299154580716,2,Regulars - loyalty programme
+76,24,1,1432.9630386609517,3,New customers - onboarding offers
+77,77,7,18701.741643787205,2,Regulars - loyalty programme
+78,23,2,6394.544341346953,3,New customers - onboarding offers
+79,7,29,129341.7793846852,0,Champions - reward & upsell
+80,38,4,11927.46115102442,2,Regulars - loyalty programme
+81,2,35,144910.34838505596,0,Champions - reward & upsell
+82,219,5,11017.613050058233,1,At risk / lost - win-back campaign
+83,31,2,5639.53742361384,3,New customers - onboarding offers
+84,29,5,11850.192590080076,2,Regulars - loyalty programme
+85,8,26,114768.7371342316,0,Champions - reward & upsell
+86,20,1,2285.159703801789,3,New customers - onboarding offers
+87,248,2,3990.850157995135,1,At risk / lost - win-back campaign
+88,18,35,169391.03811564288,0,Champions - reward & upsell
+89,21,2,3716.784892443062,3,New customers - onboarding offers
+90,5,29,147830.95490384172,0,Champions - reward & upsell
+91,20,1,1524.1245791745932,3,New customers - onboarding offers
+92,16,33,151733.85310123087,0,Champions - reward & upsell
+93,50,10,28032.065726710796,2,Regulars - loyalty programme
+94,216,5,10819.106271278397,1,At risk / lost - win-back campaign
+95,12,5,14012.660892986063,2,Regulars - loyalty programme
+96,11,1,3156.38700539699,3,New customers - onboarding offers
+97,16,7,18627.018551678433,2,Regulars - loyalty programme
+98,32,8,20851.946656155553,2,Regulars - loyalty programme
+99,243,3,7345.0411934763615,1,At risk / lost - win-back campaign
+100,27,5,11438.486623711688,2,Regulars - loyalty programme
+101,32,2,4279.0533242123265,3,New customers - onboarding offers
+102,2,11,28419.481968925495,2,Regulars - loyalty programme
+103,13,8,18675.516851437736,2,Regulars - loyalty programme
+104,30,4,17060.780683005723,2,Regulars - loyalty programme
+105,21,7,167627.96648676062,0,Champions - reward & upsell
+106,115,5,13395.429100949776,1,At risk / lost - win-back campaign
+107,16,16,61136.335628806584,0,Champions - reward & upsell
+108,17,1,2344.279152301118,3,New customers - onboarding offers
+109,5,5,15312.164418990407,2,Regulars - loyalty programme
+110,31,2,4728.995569315317,3,New customers - onboarding offers
+111,91,8,16746.354569559346,2,Regulars - loyalty programme
+112,28,28,123842.44106311556,0,Champions - reward & upsell
+113,3,16,62885.04697376013,0,Champions - reward & upsell
+114,331,1,2705.2520979271,1,At risk / lost - win-back campaign
+115,6,2,4156.535074748907,3,New customers - onboarding offers
+116,8,25,133622.21667518112,0,Champions - reward & upsell
+117,262,4,9143.94034480948,1,At risk / lost - win-back campaign
+118,258,4,10217.380818212587,1,At risk / lost - win-back campaign
+119,2,7,17961.756873926795,2,Regulars - loyalty programme
+120,352,1,3334.4710064809256,1,At risk / lost - win-back campaign
+121,7,11,33337.01280064825,2,Regulars - loyalty programme
+122,40,5,12346.664394113688,2,Regulars - loyalty programme
+123,242,5,9768.728817991145,1,At risk / lost - win-back campaign
+124,217,4,14934.731453632736,1,At risk / lost - win-back campaign
+125,11,2,2491.253126538784,3,New customers - onboarding offers
+126,13,28,113676.19626994552,0,Champions - reward & upsell
+127,6,1,1643.3597461847028,3,New customers - onboarding offers
+128,123,9,25920.763924461975,2,Regulars - loyalty programme
+129,21,1,6912.5492843366765,3,New customers - onboarding offers
+130,233,3,6648.546579860873,1,At risk / lost - win-back campaign
+131,339,2,4155.902670059333,1,At risk / lost - win-back campaign
+132,7,11,31185.052109934637,2,Regulars - loyalty programme
+133,14,11,35341.44171645754,2,Regulars - loyalty programme
+134,4,4,8284.878130425226,3,New customers - onboarding offers
+135,14,11,28895.47103680889,2,Regulars - loyalty programme
+136,261,3,5261.252076155382,1,At risk / lost - win-back campaign
+137,17,4,10522.210778617786,2,Regulars - loyalty programme
+138,291,1,2727.1931307161026,1,At risk / lost - win-back campaign
+139,7,11,28464.224779977867,2,Regulars - loyalty programme
+140,261,5,15849.418651555134,1,At risk / lost - win-back campaign
+141,39,6,21486.789569426783,2,Regulars - loyalty programme
+142,18,8,220513.8804405755,0,Champions - reward & upsell
+143,8,11,351056.0676643856,0,Champions - reward & upsell
+144,226,5,13030.544811702177,1,At risk / lost - win-back campaign
+145,263,4,9654.867311122165,1,At risk / lost - win-back campaign
+146,283,1,1411.7688055860656,1,At risk / lost - win-back campaign
+147,313,2,3615.4930812253315,1,At risk / lost - win-back campaign
+148,293,5,13608.604113366622,1,At risk / lost - win-back campaign
+149,25,1,5080.557677145057,3,New customers - onboarding offers
+150,4,10,26654.4054553576,2,Regulars - loyalty programme
+151,2,7,20789.515243484726,2,Regulars - loyalty programme
+152,19,2,3399.4967172416054,3,New customers - onboarding offers
+153,69,7,18694.060819539376,2,Regulars - loyalty programme
+154,13,2,5380.384683360251,3,New customers - onboarding offers
+155,2,1,3766.40746503949,3,New customers - onboarding offers
+156,14,7,18534.749653192568,2,Regulars - loyalty programme
+157,34,11,27929.367485011247,2,Regulars - loyalty programme
+158,15,2,6283.755862053761,3,New customers - onboarding offers
+159,14,8,35396.60442303302,2,Regulars - loyalty programme
+160,1,11,41780.37614898808,0,Champions - reward & upsell
+161,21,1,2601.3396758060476,3,New customers - onboarding offers
+162,25,2,4882.927687971324,3,New customers - onboarding offers
+163,15,9,26103.816142584685,2,Regulars - loyalty programme
+164,49,4,9673.326673667769,2,Regulars - loyalty programme
+165,34,8,21551.59116837385,2,Regulars - loyalty programme
+166,251,1,1927.2773067722753,1,At risk / lost - win-back campaign
+167,15,2,6784.565334400753,3,New customers - onboarding offers
+168,52,5,14288.204937177568,2,Regulars - loyalty programme
+169,4,2,6537.151751429117,3,New customers - onboarding offers
+170,224,5,12527.387850253373,1,At risk / lost - win-back campaign
+171,9,2,3998.981616815864,3,New customers - onboarding offers
+172,31,1,3151.9566333047537,3,New customers - onboarding offers
+173,11,8,19311.674750581213,2,Regulars - loyalty programme
+174,13,1,3791.4045385289105,3,New customers - onboarding offers
+175,243,1,4116.081118596397,1,At risk / lost - win-back campaign
+176,2,11,31419.183537473968,2,Regulars - loyalty programme
+177,39,19,94028.29539987599,0,Champions - reward & upsell
+178,19,2,7181.130015641727,3,New customers - onboarding offers
+179,272,5,18377.072576004124,1,At risk / lost - win-back campaign
+180,327,1,1991.36389667109,1,At risk / lost - win-back campaign
+181,8,5,206507.0957036579,0,Champions - reward & upsell
+182,161,4,11147.004621556833,1,At risk / lost - win-back campaign
+183,230,5,10456.73256797898,1,At risk / lost - win-back campaign
+184,18,36,167808.50499284724,0,Champions - reward & upsell
+185,257,4,7127.323218138297,1,At risk / lost - win-back campaign
+186,104,8,24025.455770548866,2,Regulars - loyalty programme
+187,1,28,117701.84184009916,0,Champions - reward & upsell
+188,4,1,2454.3682124566253,3,New customers - onboarding offers
+189,2,2,5993.804308956456,3,New customers - onboarding offers
+190,4,5,13123.190373900365,2,Regulars - loyalty programme
+191,8,10,20538.15834890632,2,Regulars - loyalty programme
+192,1,16,85441.53450199278,0,Champions - reward & upsell
+193,27,7,25105.367307250133,2,Regulars - loyalty programme
+194,184,4,6016.320423615311,1,At risk / lost - win-back campaign
+195,263,4,10178.062004667605,1,At risk / lost - win-back campaign
+196,338,3,5663.542149422991,1,At risk / lost - win-back campaign
+197,5,2,5663.519163071134,3,New customers - onboarding offers
+198,20,29,133618.53312321828,0,Champions - reward & upsell
+199,114,4,12952.770794162907,1,At risk / lost - win-back campaign
+200,3,36,146296.04194990508,0,Champions - reward & upsell
+201,120,6,15902.890225779822,1,At risk / lost - win-back campaign
+202,11,7,26659.724828666578,2,Regulars - loyalty programme
+203,18,7,27900.662437403684,2,Regulars - loyalty programme
+204,221,4,10639.95337618528,1,At risk / lost - win-back campaign
+205,256,2,8026.723858550758,1,At risk / lost - win-back campaign
+206,14,2,5187.24754963295,3,New customers - onboarding offers
+207,301,2,7964.418809860958,1,At risk / lost - win-back campaign
+208,137,4,12927.001827205371,1,At risk / lost - win-back campaign
+209,7,1,1151.2463934757188,3,New customers - onboarding offers
+210,11,1,1220.0077549302575,3,New customers - onboarding offers
+211,244,2,8988.716920379578,1,At risk / lost - win-back campaign
+212,220,3,5949.264867160857,1,At risk / lost - win-back campaign
+213,26,24,124514.17733179338,0,Champions - reward & upsell
+214,3,12,366397.90262882697,0,Champions - reward & upsell
+215,218,1,3374.0356167980726,1,At risk / lost - win-back campaign
+216,310,1,3449.853281381494,1,At risk / lost - win-back campaign
+217,1,2,8559.788579321463,3,New customers - onboarding offers
+218,1,35,190094.40710879216,0,Champions - reward & upsell
+219,228,5,12196.981361348055,1,At risk / lost - win-back campaign
+220,156,5,6182.80599167159,1,At risk / lost - win-back campaign
+221,6,1,3882.668659030527,3,New customers - onboarding offers
+222,17,2,4309.977567084104,3,New customers - onboarding offers
+223,33,10,34648.70285682832,2,Regulars - loyalty programme
+224,60,10,39599.71546993328,2,Regulars - loyalty programme
+225,31,23,99643.86988038766,0,Champions - reward & upsell
+226,5,18,96946.9686468468,0,Champions - reward & upsell
+227,45,10,29109.812653117384,2,Regulars - loyalty programme
+228,15,2,11083.541583577098,3,New customers - onboarding offers
+229,22,1,5327.060802172771,3,New customers - onboarding offers
+230,15,7,18859.616602148923,2,Regulars - loyalty programme
+231,222,4,11918.41512714821,1,At risk / lost - win-back campaign
+232,6,2,9669.475086150229,3,New customers - onboarding offers
+233,113,7,15301.244994170083,2,Regulars - loyalty programme
+234,60,6,17781.293626027174,2,Regulars - loyalty programme
+235,19,12,398155.9326678058,0,Champions - reward & upsell
+236,6,7,17277.42361320614,2,Regulars - loyalty programme
+237,16,2,8328.128441729385,3,New customers - onboarding offers
+238,228,4,9327.598593147814,1,At risk / lost - win-back campaign
+239,5,36,169792.0565739522,0,Champions - reward & upsell
+240,4,1,5430.3993280491895,3,New customers - onboarding offers
+241,9,8,17596.770919689727,2,Regulars - loyalty programme
+242,31,7,26736.64039347628,2,Regulars - loyalty programme
+243,20,2,3129.4757474785974,3,New customers - onboarding offers
+244,3,22,93439.28713961328,0,Champions - reward & upsell
+245,22,1,2511.377729356334,3,New customers - onboarding offers
+246,223,5,15483.10543700944,1,At risk / lost - win-back campaign
+247,7,38,180807.00068350413,0,Champions - reward & upsell
+248,85,9,23375.954008780816,2,Regulars - loyalty programme
+249,13,19,75452.20327329608,0,Champions - reward & upsell
+250,24,27,133345.50774442946,0,Champions - reward & upsell
+251,9,11,26366.185563119816,2,Regulars - loyalty programme
+252,31,4,9498.26295072638,2,Regulars - loyalty programme
+253,6,2,5886.552905085398,3,New customers - onboarding offers
+254,43,21,97424.96125459152,0,Champions - reward & upsell
+255,226,3,10700.409062798402,1,At risk / lost - win-back campaign
+256,243,4,8469.64800359693,1,At risk / lost - win-back campaign
+257,269,1,8808.058446812913,1,At risk / lost - win-back campaign
+258,69,17,73747.09631340553,0,Champions - reward & upsell
+259,266,4,9004.520487522783,1,At risk / lost - win-back campaign
+260,8,10,26597.389885038698,2,Regulars - loyalty programme
+261,4,30,148902.13325386672,0,Champions - reward & upsell
+262,2,22,96031.62870221687,0,Champions - reward & upsell
+263,69,9,29033.96001277282,2,Regulars - loyalty programme
+264,289,3,9477.368853537442,1,At risk / lost - win-back campaign
+265,9,6,17599.52423900253,2,Regulars - loyalty programme
+266,2,2,7039.038205366936,3,New customers - onboarding offers
+267,9,24,113214.66862835405,0,Champions - reward & upsell
+268,11,8,25623.105124596066,2,Regulars - loyalty programme
+269,36,11,29551.295801079996,2,Regulars - loyalty programme
+270,59,4,8387.239605952771,1,At risk / lost - win-back campaign
+271,2,2,7880.167374717832,3,New customers - onboarding offers
+272,235,4,8019.940971281101,1,At risk / lost - win-back campaign
+273,216,3,4253.053126164961,1,At risk / lost - win-back campaign
+274,242,2,7419.320775401056,1,At risk / lost - win-back campaign
+275,226,5,16363.531839580337,1,At risk / lost - win-back campaign
+276,353,1,3753.386827117875,1,At risk / lost - win-back campaign
+277,37,8,27296.308014982384,2,Regulars - loyalty programme
+278,188,4,10162.74855049883,1,At risk / lost - win-back campaign
+279,239,1,1457.2630810515172,1,At risk / lost - win-back campaign
+280,95,4,11771.757495261227,1,At risk / lost - win-back campaign
+281,8,12,301739.18007171294,0,Champions - reward & upsell
+282,305,3,9260.573305671014,1,At risk / lost - win-back campaign
+283,4,1,1800.649992132623,3,New customers - onboarding offers
+284,10,2,7566.78400725911,3,New customers - onboarding offers
+285,267,3,4254.776614869309,1,At risk / lost - win-back campaign
+286,29,2,3860.3933114698484,3,New customers - onboarding offers
+287,29,8,25250.248480153543,2,Regulars - loyalty programme
+288,218,5,15567.243294318023,1,At risk / lost - win-back campaign
+289,19,2,4876.530853863329,3,New customers - onboarding offers
+290,217,3,8363.935158955297,1,At risk / lost - win-back campaign
+291,90,7,16646.27808806965,2,Regulars - loyalty programme
+292,223,3,6182.040880301685,1,At risk / lost - win-back campaign
+293,36,7,18164.197746370228,2,Regulars - loyalty programme
+294,3,10,20834.284311303327,2,Regulars - loyalty programme
+295,3,4,8592.526751377056,3,New customers - onboarding offers
+296,12,2,4231.604240894147,3,New customers - onboarding offers
+297,49,10,32170.610108759098,2,Regulars - loyalty programme
+298,270,1,1209.4205041008054,1,At risk / lost - win-back campaign
+299,225,4,13140.53154310653,1,At risk / lost - win-back campaign
+300,7,1,977.3288027813746,3,New customers - onboarding offers
+301,10,2,3390.6659693556935,3,New customers - onboarding offers
+302,49,6,18027.154766880198,2,Regulars - loyalty programme
+303,248,2,4901.4581527716055,1,At risk / lost - win-back campaign
+304,32,17,77069.42214310676,0,Champions - reward & upsell
+305,232,5,14361.190704208024,1,At risk / lost - win-back campaign
+306,8,2,4204.321323734994,3,New customers - onboarding offers
+307,23,7,23788.254432824702,2,Regulars - loyalty programme
+308,282,3,9024.353390032227,1,At risk / lost - win-back campaign
+309,27,2,8458.102075600174,3,New customers - onboarding offers
+310,339,1,3503.0264052273355,1,At risk / lost - win-back campaign
+311,17,8,311226.9858160677,0,Champions - reward & upsell
+312,50,12,337030.64982926013,0,Champions - reward & upsell
+313,7,1,1609.447556291768,3,New customers - onboarding offers
+314,20,1,1391.763246311999,3,New customers - onboarding offers
+315,10,18,80545.98810134019,0,Champions - reward & upsell
+316,321,1,5276.160203515886,1,At risk / lost - win-back campaign
+317,12,2,3231.850437616252,3,New customers - onboarding offers
+318,56,6,13122.640492215125,2,Regulars - loyalty programme
+319,84,6,21324.61276925246,2,Regulars - loyalty programme
+320,27,11,265265.2193568201,0,Champions - reward & upsell
+321,125,8,32145.96620226167,2,Regulars - loyalty programme
+322,16,1,2194.567838932248,3,New customers - onboarding offers
+323,104,5,16286.335305055502,1,At risk / lost - win-back campaign
+324,21,2,7631.595875950437,3,New customers - onboarding offers
+325,30,1,3020.7714000989827,3,New customers - onboarding offers
+326,4,17,69788.50829670683,0,Champions - reward & upsell
+327,48,11,28913.809174280563,2,Regulars - loyalty programme
+328,5,9,17502.588473545784,2,Regulars - loyalty programme
+329,318,1,2764.9539466014626,1,At risk / lost - win-back campaign
+330,9,10,31841.113230862444,2,Regulars - loyalty programme
+331,14,2,3743.955833640506,3,New customers - onboarding offers
+332,56,9,29767.303637035446,2,Regulars - loyalty programme
+333,6,11,33091.13699953481,2,Regulars - loyalty programme
+334,103,10,18399.938002588606,2,Regulars - loyalty programme
+335,22,1,1965.259942799427,3,New customers - onboarding offers
+336,308,2,6450.1532073214385,1,At risk / lost - win-back campaign
+337,228,4,15415.172655310947,1,At risk / lost - win-back campaign
+338,355,1,2781.9395727671795,1,At risk / lost - win-back campaign
+339,18,39,187610.76022801618,0,Champions - reward & upsell
+340,5,38,159884.08729450128,0,Champions - reward & upsell
+341,125,4,11667.119645495572,1,At risk / lost - win-back campaign
+342,300,1,1441.484469550759,1,At risk / lost - win-back campaign
+343,13,5,172461.70758600868,0,Champions - reward & upsell
+344,258,5,16393.48579596509,1,At risk / lost - win-back campaign
+345,5,11,25130.96119633903,2,Regulars - loyalty programme
+346,25,9,26078.00065611555,2,Regulars - loyalty programme
+347,19,2,8173.7704446267435,3,New customers - onboarding offers
+348,10,1,2417.770284482265,3,New customers - onboarding offers
+349,8,10,30072.89476176373,2,Regulars - loyalty programme
+350,248,4,10935.493412408978,1,At risk / lost - win-back campaign
+351,45,10,25238.24478796399,2,Regulars - loyalty programme
+352,252,5,8184.913241998158,1,At risk / lost - win-back campaign
+353,86,5,14143.992879611887,1,At risk / lost - win-back campaign
+354,99,8,24813.137557648904,2,Regulars - loyalty programme
+355,7,25,126206.27859843714,0,Champions - reward & upsell
+356,103,9,20407.648167065287,2,Regulars - loyalty programme
+357,9,1,1686.6844576918634,3,New customers - onboarding offers
+358,24,7,20584.18708503626,2,Regulars - loyalty programme
+359,14,8,245843.57029043883,0,Champions - reward & upsell
+360,9,2,4077.221590167364,3,New customers - onboarding offers
+361,9,2,1940.8736960905894,3,New customers - onboarding offers
+362,1,1,2476.181153377062,3,New customers - onboarding offers
+363,18,10,32024.47149431222,2,Regulars - loyalty programme
+364,30,7,18741.279404698915,2,Regulars - loyalty programme
+365,27,11,41676.013398708914,2,Regulars - loyalty programme
+366,216,3,5528.410311488544,1,At risk / lost - win-back campaign
+367,60,8,23302.3939907975,2,Regulars - loyalty programme
+368,24,2,6172.221734759987,3,New customers - onboarding offers
+369,241,4,10768.855671943322,1,At risk / lost - win-back campaign
+370,1,4,12942.195548287016,3,New customers - onboarding offers
+371,228,2,4093.9227537421357,1,At risk / lost - win-back campaign
+372,2,2,6176.827529645425,3,New customers - onboarding offers
+373,224,5,14604.15775413063,1,At risk / lost - win-back campaign
+374,21,1,1496.962457165237,3,New customers - onboarding offers
+375,13,22,109646.82073169407,0,Champions - reward & upsell
+376,20,1,2670.422267146295,3,New customers - onboarding offers
+377,3,1,1443.5072169697412,3,New customers - onboarding offers
+378,15,26,122026.89529130215,0,Champions - reward & upsell
+379,7,2,7608.009626100633,3,New customers - onboarding offers
+380,44,11,25762.22453757272,2,Regulars - loyalty programme
+381,76,7,23369.04429795257,2,Regulars - loyalty programme
+382,6,2,5208.0515973684305,3,New customers - onboarding offers
+383,30,2,10880.848248165616,3,New customers - onboarding offers
+384,4,16,75345.58791385024,0,Champions - reward & upsell
+385,38,16,80514.1664717448,0,Champions - reward & upsell
+386,50,34,158599.70388938944,0,Champions - reward & upsell
+387,87,5,26270.674936232946,2,Regulars - loyalty programme
+388,326,1,2891.3327393660156,1,At risk / lost - win-back campaign
+389,334,2,5715.170533547644,1,At risk / lost - win-back campaign
+390,31,8,28141.85867428036,2,Regulars - loyalty programme
+391,21,4,11578.21573773377,2,Regulars - loyalty programme
+392,91,6,17313.125193854466,2,Regulars - loyalty programme
+393,1,27,153013.40902209026,0,Champions - reward & upsell
+394,27,10,218595.58740900643,0,Champions - reward & upsell
+395,264,1,2741.3319983484657,1,At risk / lost - win-back campaign
+396,78,10,28494.00278081441,2,Regulars - loyalty programme
+397,4,36,148901.8381401149,0,Champions - reward & upsell
+398,4,39,202595.96660017612,0,Champions - reward & upsell
+399,245,3,9605.957973802815,1,At risk / lost - win-back campaign
+400,261,2,5307.77448494414,1,At risk / lost - win-back campaign
+401,2,2,5294.36471702931,3,New customers - onboarding offers
+402,2,5,18602.954243996006,2,Regulars - loyalty programme
+403,137,9,32154.590495118908,2,Regulars - loyalty programme
+404,71,5,104550.59424356441,2,Regulars - loyalty programme
+405,69,7,17060.00533408205,2,Regulars - loyalty programme
+406,7,1,4159.177531485568,3,New customers - onboarding offers
+407,223,5,12875.720191712517,1,At risk / lost - win-back campaign
+408,31,20,83667.71856108481,0,Champions - reward & upsell
+409,279,1,2808.4146701412014,1,At risk / lost - win-back campaign
+410,158,6,19749.52666173802,1,At risk / lost - win-back campaign
+411,217,4,11474.16817104018,1,At risk / lost - win-back campaign
+412,7,1,6286.218163049127,3,New customers - onboarding offers
+413,227,2,4835.304203183914,1,At risk / lost - win-back campaign
+414,1,10,29249.62413785631,2,Regulars - loyalty programme
+415,251,3,8746.229296367303,1,At risk / lost - win-back campaign
+416,6,17,70760.30281775708,0,Champions - reward & upsell
+417,235,5,15145.627289428465,1,At risk / lost - win-back campaign
+418,247,5,13062.904203820857,1,At risk / lost - win-back campaign
+419,6,11,350055.69375094323,0,Champions - reward & upsell
+420,147,5,11218.40040385399,1,At risk / lost - win-back campaign
+421,8,8,23126.55376304841,2,Regulars - loyalty programme
+422,12,21,94575.76025201929,0,Champions - reward & upsell
+423,7,8,23974.05449427312,2,Regulars - loyalty programme
+424,29,20,84401.01374230938,0,Champions - reward & upsell
+425,266,4,10659.047415367875,1,At risk / lost - win-back campaign
+426,18,31,126846.56351449277,0,Champions - reward & upsell
+427,228,4,11760.865847885707,1,At risk / lost - win-back campaign
+428,22,1,2050.6146888798935,3,New customers - onboarding offers
+429,23,4,8947.337645151612,2,Regulars - loyalty programme
+430,16,10,25254.74677358376,2,Regulars - loyalty programme
+431,338,1,1593.4812481198032,1,At risk / lost - win-back campaign
+432,19,2,3520.9713561493777,3,New customers - onboarding offers
+433,31,1,2469.2228828819407,3,New customers - onboarding offers
+434,34,10,34463.58458137548,2,Regulars - loyalty programme
+435,258,4,19285.393570324133,1,At risk / lost - win-back campaign
+436,222,5,20957.32679322503,1,At risk / lost - win-back campaign
+437,31,1,1113.6533764084004,3,New customers - onboarding offers
+438,329,1,1701.281784543086,1,At risk / lost - win-back campaign
+439,226,3,6413.920403974562,1,At risk / lost - win-back campaign
+440,44,6,19811.346964265576,2,Regulars - loyalty programme
+441,287,4,10377.768792791061,1,At risk / lost - win-back campaign
+442,238,1,1578.162590909501,1,At risk / lost - win-back campaign
+443,86,5,24429.75763344227,2,Regulars - loyalty programme
+444,67,7,17281.59245743056,2,Regulars - loyalty programme
+445,143,5,10020.96329008025,1,At risk / lost - win-back campaign
+446,3,1,5603.863220277839,3,New customers - onboarding offers
+447,90,8,23816.333806652954,2,Regulars - loyalty programme
+448,357,1,1874.3831647998786,1,At risk / lost - win-back campaign
+449,17,8,21618.698412374666,2,Regulars - loyalty programme
+450,76,6,18761.727350162517,2,Regulars - loyalty programme
+451,17,6,188828.1487341337,0,Champions - reward & upsell
+452,13,5,21362.433247096084,2,Regulars - loyalty programme
+453,4,26,115449.96122385585,0,Champions - reward & upsell
+454,23,10,25031.02304074644,2,Regulars - loyalty programme
+455,53,5,17738.9501149727,2,Regulars - loyalty programme
+456,3,2,3479.162728077412,3,New customers - onboarding offers
+457,32,4,15972.61124323451,2,Regulars - loyalty programme
+458,10,1,3816.5300761008116,3,New customers - onboarding offers
+459,217,5,17570.84202785374,1,At risk / lost - win-back campaign
+460,30,1,2144.13296939613,3,New customers - onboarding offers
+461,6,4,12421.422079447597,2,Regulars - loyalty programme
+462,36,9,24325.190176893375,2,Regulars - loyalty programme
+463,1,2,3761.3180762652214,3,New customers - onboarding offers
+464,13,1,3385.2529350047002,3,New customers - onboarding offers
+465,264,4,12267.499724519523,1,At risk / lost - win-back campaign
+466,287,3,5187.875958718277,1,At risk / lost - win-back campaign
+467,245,1,1521.005807962827,1,At risk / lost - win-back campaign
+468,13,39,178973.811853515,0,Champions - reward & upsell
+469,263,4,13524.903053665039,1,At risk / lost - win-back campaign
+470,269,5,10119.78224428553,1,At risk / lost - win-back campaign
+471,69,10,30141.08236174868,2,Regulars - loyalty programme
+472,31,6,17361.625427756502,2,Regulars - loyalty programme
+473,5,20,96678.87738298051,0,Champions - reward & upsell
+474,7,22,111788.98360225515,0,Champions - reward & upsell
+475,27,10,31536.659211190417,2,Regulars - loyalty programme
+476,251,3,9348.81171159025,1,At risk / lost - win-back campaign
+477,26,1,1779.9404493723791,3,New customers - onboarding offers
+478,3,10,33052.30883861477,2,Regulars - loyalty programme
+479,15,2,4763.3293489915195,3,New customers - onboarding offers
+480,23,7,22319.57361946894,2,Regulars - loyalty programme
+481,3,4,17315.45506579523,2,Regulars - loyalty programme
+482,33,2,3883.638018676813,3,New customers - onboarding offers
+483,35,1,2033.8448121932297,3,New customers - onboarding offers
+484,7,22,83631.97243886531,0,Champions - reward & upsell
+485,58,8,27328.50807109208,2,Regulars - loyalty programme
+486,231,4,9561.487380177998,1,At risk / lost - win-back campaign
+487,276,4,11254.567172578838,1,At risk / lost - win-back campaign
+488,19,25,120043.96386553175,0,Champions - reward & upsell
+489,9,30,119742.93735045889,0,Champions - reward & upsell
+490,54,10,30322.337630502127,2,Regulars - loyalty programme
+491,5,30,123731.50754577073,0,Champions - reward & upsell
+492,81,7,17889.20155613735,2,Regulars - loyalty programme
+493,37,4,11022.486231558794,2,Regulars - loyalty programme
+494,45,21,111313.42044947472,0,Champions - reward & upsell
+495,31,28,125921.98404529996,0,Champions - reward & upsell
+496,10,9,25462.461474494452,2,Regulars - loyalty programme
+497,254,3,6752.213748204992,1,At risk / lost - win-back campaign
+498,19,11,34191.073829797555,2,Regulars - loyalty programme
+499,104,4,9708.802619744434,1,At risk / lost - win-back campaign
+500,5,2,6364.79617643967,3,New customers - onboarding offers
+501,17,1,752.7767122376038,3,New customers - onboarding offers
+502,226,3,10215.239538668462,1,At risk / lost - win-back campaign
+503,54,7,17772.09351692077,2,Regulars - loyalty programme
+504,6,4,11271.846185711314,2,Regulars - loyalty programme
+505,2,18,85568.17919428457,0,Champions - reward & upsell
+506,51,8,28370.02414874183,2,Regulars - loyalty programme
+507,17,2,5598.702376710999,3,New customers - onboarding offers
+508,7,2,8852.698663714364,3,New customers - onboarding offers
+509,20,11,34464.0084942841,2,Regulars - loyalty programme
+510,13,7,299199.6164507004,0,Champions - reward & upsell
+511,256,1,1866.5924769563123,1,At risk / lost - win-back campaign
+512,1,30,133134.6073450504,0,Champions - reward & upsell
+513,226,2,3706.1565052028564,1,At risk / lost - win-back campaign
+514,7,34,158443.29372599357,0,Champions - reward & upsell
+515,14,9,31026.72225867885,2,Regulars - loyalty programme
+516,41,6,19319.20372711748,2,Regulars - loyalty programme
+517,10,26,130226.25296240255,0,Champions - reward & upsell
+518,251,2,7682.83605254619,1,At risk / lost - win-back campaign
+519,22,1,2382.657153285194,3,New customers - onboarding offers
+520,302,4,14588.02536480091,1,At risk / lost - win-back campaign
+521,48,9,30227.844112431005,2,Regulars - loyalty programme
+522,7,1,1765.8542342118653,3,New customers - onboarding offers
+523,25,20,82655.62025432524,0,Champions - reward & upsell
+524,10,1,3814.2506133337342,3,New customers - onboarding offers
+525,6,1,1419.9899289088398,3,New customers - onboarding offers
+526,6,36,165830.64556115857,0,Champions - reward & upsell
+527,17,7,18282.12161287391,2,Regulars - loyalty programme
+528,7,1,3201.376526290315,3,New customers - onboarding offers
+529,5,29,144282.89644881728,0,Champions - reward & upsell
+530,15,7,184746.20560879522,0,Champions - reward & upsell
+531,34,1,1686.0549442418826,3,New customers - onboarding offers
+532,79,10,25169.028180154444,2,Regulars - loyalty programme
+533,218,5,13452.998787665176,1,At risk / lost - win-back campaign
+534,266,4,9556.929536558378,1,At risk / lost - win-back campaign
+535,217,4,7458.632815526024,1,At risk / lost - win-back campaign
+536,244,1,3353.4849499562292,1,At risk / lost - win-back campaign
+537,17,7,12955.134902220685,2,Regulars - loyalty programme
+538,222,4,7737.008457969568,1,At risk / lost - win-back campaign
+539,1,2,4465.454698127253,3,New customers - onboarding offers
+540,12,1,3629.7743161925814,3,New customers - onboarding offers
+541,223,5,12136.825569840908,1,At risk / lost - win-back campaign
+542,33,1,3180.7638505098344,3,New customers - onboarding offers
+543,33,2,5781.735008499246,3,New customers - onboarding offers
+544,303,4,10917.865316248945,1,At risk / lost - win-back campaign
+545,4,17,76702.63395124403,0,Champions - reward & upsell
+546,226,3,3553.210814667888,1,At risk / lost - win-back campaign
+547,45,5,134121.70341931272,2,Regulars - loyalty programme
+548,8,27,149897.12426453008,0,Champions - reward & upsell
+549,10,9,28016.06599936451,2,Regulars - loyalty programme
+550,10,17,65887.94950859464,0,Champions - reward & upsell
+551,34,12,377230.4631834303,0,Champions - reward & upsell
+552,5,8,17362.703530431394,2,Regulars - loyalty programme
+553,306,4,11229.617377566978,1,At risk / lost - win-back campaign
+554,40,29,138136.3659706362,0,Champions - reward & upsell
+555,107,5,13217.948299642529,1,At risk / lost - win-back campaign
+556,54,8,20877.54410309133,2,Regulars - loyalty programme
+557,227,5,19378.573492511146,1,At risk / lost - win-back campaign
+558,17,26,112282.6638730548,0,Champions - reward & upsell
+559,13,10,292367.45883758843,0,Champions - reward & upsell
+560,2,1,9445.215868065734,3,New customers - onboarding offers
+561,225,2,6898.851531829445,1,At risk / lost - win-back campaign
+562,12,4,12526.293673805194,2,Regulars - loyalty programme
+563,93,6,16458.102608403973,2,Regulars - loyalty programme
+564,47,7,20540.51809226569,2,Regulars - loyalty programme
+565,53,8,19425.67579866704,2,Regulars - loyalty programme
+566,48,9,24726.833806243925,2,Regulars - loyalty programme
+567,251,4,13308.702268919733,1,At risk / lost - win-back campaign
+568,5,7,16470.007872759063,2,Regulars - loyalty programme
+569,45,9,22981.103314596705,2,Regulars - loyalty programme
+570,352,1,1476.356367946535,1,At risk / lost - win-back campaign
+571,243,3,7631.267914589911,1,At risk / lost - win-back campaign
+572,1,28,133773.50155298307,0,Champions - reward & upsell
+573,17,1,3836.4881053515155,3,New customers - onboarding offers
+574,10,27,140026.3977652983,0,Champions - reward & upsell
+575,9,39,195869.91090573688,0,Champions - reward & upsell
+576,26,8,19937.241592594037,2,Regulars - loyalty programme
+577,56,7,21206.132149375466,2,Regulars - loyalty programme
+578,4,17,72169.75922970091,0,Champions - reward & upsell
+579,55,21,87976.58511543069,0,Champions - reward & upsell
+580,9,4,10011.252046501279,2,Regulars - loyalty programme
+581,20,4,18822.857474654782,2,Regulars - loyalty programme
+582,273,1,2537.1047166362987,1,At risk / lost - win-back campaign
+583,31,1,2461.6440286584293,3,New customers - onboarding offers
+584,58,6,20001.89107295187,2,Regulars - loyalty programme
+585,22,10,22496.754035493504,2,Regulars - loyalty programme
+586,15,6,19368.08345923799,2,Regulars - loyalty programme
+587,15,19,94811.61749030159,0,Champions - reward & upsell
+588,311,1,2952.373255954033,1,At risk / lost - win-back campaign
+589,4,8,206179.36989955205,0,Champions - reward & upsell
+590,216,4,13910.083927788572,1,At risk / lost - win-back campaign
+591,221,5,10064.928729872296,1,At risk / lost - win-back campaign
+592,12,1,5336.255197895261,3,New customers - onboarding offers
+593,24,11,30055.336845986436,2,Regulars - loyalty programme
+594,131,7,14322.869100115164,1,At risk / lost - win-back campaign
+595,33,18,86020.45720675492,0,Champions - reward & upsell
+596,3,4,12326.451929659528,3,New customers - onboarding offers
+597,22,4,7613.268558176018,2,Regulars - loyalty programme
+598,17,1,4718.984830810674,3,New customers - onboarding offers
+599,6,11,27637.982304345896,2,Regulars - loyalty programme
+600,59,13,289635.83070682024,0,Champions - reward & upsell
+601,8,2,6819.647746194019,3,New customers - onboarding offers
+602,9,34,155602.9959562335,0,Champions - reward & upsell
+603,224,1,6456.727624724905,1,At risk / lost - win-back campaign
+604,112,4,17842.80920234377,1,At risk / lost - win-back campaign
+605,21,6,17171.229638358407,2,Regulars - loyalty programme
+606,365,1,3924.0464551732175,1,At risk / lost - win-back campaign
+607,29,11,39141.06685771044,2,Regulars - loyalty programme
+608,111,4,15152.51867925706,1,At risk / lost - win-back campaign
+609,16,5,14453.80504222684,2,Regulars - loyalty programme
+610,46,6,13211.916024438875,2,Regulars - loyalty programme
+611,235,1,2587.079147883139,1,At risk / lost - win-back campaign
+612,5,12,345807.39383915433,0,Champions - reward & upsell
+613,10,2,4996.115262955736,3,New customers - onboarding offers
+614,11,2,5493.457154188493,3,New customers - onboarding offers
+615,247,5,13924.856065795298,1,At risk / lost - win-back campaign
+616,11,2,3972.49895351613,3,New customers - onboarding offers
+617,2,2,6876.026840287113,3,New customers - onboarding offers
+618,78,17,91408.79597572197,0,Champions - reward & upsell
+619,50,39,185205.16434025374,0,Champions - reward & upsell
+620,13,11,33345.182581928006,2,Regulars - loyalty programme
+621,263,4,9793.96672091679,1,At risk / lost - win-back campaign
+622,221,3,5666.755488926755,1,At risk / lost - win-back campaign
+623,315,3,7388.801149397983,1,At risk / lost - win-back campaign
+624,9,8,29240.505211340187,2,Regulars - loyalty programme
+625,239,3,8514.68120911709,1,At risk / lost - win-back campaign
+626,11,8,24262.52054846514,2,Regulars - loyalty programme
+627,260,2,5904.103961178633,1,At risk / lost - win-back campaign
+628,220,4,16963.34164369931,1,At risk / lost - win-back campaign
+629,220,5,9914.990463600147,1,At risk / lost - win-back campaign
+630,18,2,6503.236362034206,3,New customers - onboarding offers
+631,330,2,3563.4276909300497,1,At risk / lost - win-back campaign
+632,7,13,320832.667284957,0,Champions - reward & upsell
+633,12,2,6117.063043831923,3,New customers - onboarding offers
+634,331,2,3977.792815523295,1,At risk / lost - win-back campaign
+635,55,10,26215.88870973711,2,Regulars - loyalty programme
+636,62,5,104262.57920803266,2,Regulars - loyalty programme
+637,7,5,9458.818363821778,2,Regulars - loyalty programme
+638,14,39,174937.11031119584,0,Champions - reward & upsell
+639,219,5,17593.18744840473,1,At risk / lost - win-back campaign
+640,38,39,172152.50395955335,0,Champions - reward & upsell
+641,239,3,10193.175333070834,1,At risk / lost - win-back campaign
+642,11,1,3620.31849490653,3,New customers - onboarding offers
+643,17,1,2152.5859369849013,3,New customers - onboarding offers
+644,14,9,19251.925863106284,2,Regulars - loyalty programme
+645,45,8,18420.894039145118,2,Regulars - loyalty programme
+646,52,5,9307.594954730865,2,Regulars - loyalty programme
+647,14,10,302361.409059565,0,Champions - reward & upsell
+648,92,6,19075.267158526185,2,Regulars - loyalty programme
+649,14,1,3256.4823248955827,3,New customers - onboarding offers
+650,8,2,3841.5852340257834,3,New customers - onboarding offers
+651,18,11,26969.729250435794,2,Regulars - loyalty programme
+652,23,6,19517.472744439892,2,Regulars - loyalty programme
+653,269,5,15467.968137721657,1,At risk / lost - win-back campaign
+654,259,3,6567.35786022161,1,At risk / lost - win-back campaign
+655,15,31,156915.97231500671,0,Champions - reward & upsell
+656,233,4,7580.23142224462,1,At risk / lost - win-back campaign
+657,31,11,43274.677330749444,2,Regulars - loyalty programme
+658,20,5,11192.566972249388,2,Regulars - loyalty programme
+659,13,7,23358.455489826396,2,Regulars - loyalty programme
+660,5,2,2930.060604144525,3,New customers - onboarding offers
+661,24,8,247025.10903218138,0,Champions - reward & upsell
+662,18,1,1141.3057377013747,3,New customers - onboarding offers
+663,4,7,14166.584365454122,2,Regulars - loyalty programme
+664,348,1,3858.454413510248,1,At risk / lost - win-back campaign
+665,32,16,71036.56381934065,0,Champions - reward & upsell
+666,36,6,180197.8204132064,2,Regulars - loyalty programme
+667,5,15,72064.45749623029,0,Champions - reward & upsell
+668,9,38,170810.9510316081,0,Champions - reward & upsell
+669,227,1,1981.0922770680424,1,At risk / lost - win-back campaign
+670,12,17,78851.08620930997,0,Champions - reward & upsell
+671,20,9,185746.22865921102,0,Champions - reward & upsell
+672,9,29,146102.4571784169,0,Champions - reward & upsell
+673,54,7,10630.521894237954,2,Regulars - loyalty programme
+674,234,2,4133.596644232329,1,At risk / lost - win-back campaign
+675,20,2,4549.469372312772,3,New customers - onboarding offers
+676,18,11,29190.870852267235,2,Regulars - loyalty programme
+677,334,1,3367.459987595227,1,At risk / lost - win-back campaign
+678,15,11,29981.833112961514,2,Regulars - loyalty programme
+679,20,1,4112.625747695061,3,New customers - onboarding offers
+680,198,4,9701.06863354795,1,At risk / lost - win-back campaign
+681,239,2,4999.003875226397,1,At risk / lost - win-back campaign
+682,4,30,126334.35626514343,0,Champions - reward & upsell
+683,241,5,12429.114855702552,1,At risk / lost - win-back campaign
+684,11,30,134051.3157773939,0,Champions - reward & upsell
+685,4,20,77173.52871143685,0,Champions - reward & upsell
+686,10,10,30181.080306943823,2,Regulars - loyalty programme
+687,23,20,82788.69085180374,0,Champions - reward & upsell
+688,5,11,28480.69486128528,2,Regulars - loyalty programme
+689,4,2,5958.5957350493245,3,New customers - onboarding offers
+690,9,4,11150.170165974345,2,Regulars - loyalty programme
+691,222,3,12073.045577888775,1,At risk / lost - win-back campaign
+692,244,2,3746.423876154718,1,At risk / lost - win-back campaign
+693,240,5,12530.268397051204,1,At risk / lost - win-back campaign
+694,62,6,19622.456653755056,2,Regulars - loyalty programme
+695,15,21,113683.85539219494,0,Champions - reward & upsell
+696,2,1,3497.1830324391626,3,New customers - onboarding offers
+697,85,6,191395.6305053828,2,Regulars - loyalty programme
+698,46,9,29873.282456050103,2,Regulars - loyalty programme
+699,47,9,26070.96413570561,2,Regulars - loyalty programme
+700,16,1,3639.529449962103,3,New customers - onboarding offers
+701,12,8,23992.173906482174,2,Regulars - loyalty programme
+702,22,32,150449.6168204006,0,Champions - reward & upsell
+703,12,14,375419.4664109931,0,Champions - reward & upsell
+704,3,16,72483.52064104931,0,Champions - reward & upsell
+705,3,39,203129.16964690213,0,Champions - reward & upsell
+706,4,2,1725.3290278545996,3,New customers - onboarding offers
+707,217,4,8865.031581919757,1,At risk / lost - win-back campaign
+708,7,1,3977.665675394967,3,New customers - onboarding offers
+709,252,5,15358.05539370715,1,At risk / lost - win-back campaign
+710,241,5,11259.070187703845,1,At risk / lost - win-back campaign
+711,94,7,18071.257479100903,2,Regulars - loyalty programme
+712,35,1,4225.418150727728,3,New customers - onboarding offers
+713,48,9,31352.18824858992,2,Regulars - loyalty programme
+714,210,4,6291.856611399275,1,At risk / lost - win-back campaign
+715,232,1,3838.8268255511607,1,At risk / lost - win-back campaign
+716,3,19,80856.91388796672,0,Champions - reward & upsell
+717,8,6,18928.21088413161,2,Regulars - loyalty programme
+718,1,1,2902.109945364821,3,New customers - onboarding offers
+719,46,4,7382.500565206223,2,Regulars - loyalty programme
+720,16,1,2785.6593210171513,3,New customers - onboarding offers
+721,17,2,5683.8636637191275,3,New customers - onboarding offers
+722,29,10,25556.181963559615,2,Regulars - loyalty programme
+723,12,6,185654.8776602278,0,Champions - reward & upsell
+724,226,4,16919.564680235264,1,At risk / lost - win-back campaign
+725,11,8,19415.651711421597,2,Regulars - loyalty programme
+726,223,2,7018.9921075051425,1,At risk / lost - win-back campaign
+727,274,2,4566.663445502939,1,At risk / lost - win-back campaign
+728,17,11,33091.12219381847,2,Regulars - loyalty programme
+729,28,6,17136.336291089883,2,Regulars - loyalty programme
+730,17,14,277522.3283745489,0,Champions - reward & upsell
+731,6,9,20065.778251898493,2,Regulars - loyalty programme
+732,51,8,25684.81633597616,2,Regulars - loyalty programme
+733,80,5,13316.75423856633,2,Regulars - loyalty programme
+734,250,5,10520.974096339216,1,At risk / lost - win-back campaign
+735,59,4,10854.65017478861,2,Regulars - loyalty programme
+736,34,7,23660.949122042188,2,Regulars - loyalty programme
+737,2,2,4664.577273008687,3,New customers - onboarding offers
+738,296,3,5160.589578048917,1,At risk / lost - win-back campaign
+739,290,2,4541.7998403065585,1,At risk / lost - win-back campaign
+740,9,23,92528.52841392964,0,Champions - reward & upsell
+741,261,2,3556.524060479491,1,At risk / lost - win-back campaign
+742,7,2,6206.933449955415,3,New customers - onboarding offers
+743,16,2,11523.160708503856,3,New customers - onboarding offers
+744,267,4,7019.224823919283,1,At risk / lost - win-back campaign
+745,229,4,12631.369973449648,1,At risk / lost - win-back campaign
+746,24,11,26926.78477161335,2,Regulars - loyalty programme
+747,29,2,4567.060308687504,3,New customers - onboarding offers
+748,35,1,2755.750131249121,3,New customers - onboarding offers
+749,323,3,7766.243379808881,1,At risk / lost - win-back campaign
+750,4,29,112653.94923438513,0,Champions - reward & upsell
+751,80,10,23851.881687640034,2,Regulars - loyalty programme
+752,2,20,102319.89794107023,0,Champions - reward & upsell
+753,6,2,4608.627633600177,3,New customers - onboarding offers
+754,1,6,18367.900120500817,2,Regulars - loyalty programme
+755,18,11,36780.82107843051,2,Regulars - loyalty programme
+756,217,1,1655.2284415982351,1,At risk / lost - win-back campaign
+757,4,1,2181.478906654161,3,New customers - onboarding offers
+758,270,4,7605.860438831235,1,At risk / lost - win-back campaign
+759,5,1,9323.582681081569,3,New customers - onboarding offers
+760,31,8,19202.59524135402,2,Regulars - loyalty programme
+761,67,7,242122.0358135434,0,Champions - reward & upsell
+762,47,5,12032.498169494105,2,Regulars - loyalty programme
+763,3,4,15514.405953583744,2,Regulars - loyalty programme
+764,9,38,190576.9906927773,0,Champions - reward & upsell
+765,10,1,2473.2173767833924,3,New customers - onboarding offers
+766,4,25,105703.84303742432,0,Champions - reward & upsell
+767,27,9,21538.951565028867,2,Regulars - loyalty programme
+768,1,6,14186.092361093597,2,Regulars - loyalty programme
+769,15,1,1327.239213336845,3,New customers - onboarding offers
+770,2,11,331590.17266649107,0,Champions - reward & upsell
+771,9,6,12402.12690166678,2,Regulars - loyalty programme
+772,25,1,1768.4922932721317,3,New customers - onboarding offers
+773,26,2,4874.401006189992,3,New customers - onboarding offers
+774,75,9,17337.296631995345,2,Regulars - loyalty programme
+775,3,9,20706.773179196167,2,Regulars - loyalty programme
+776,15,2,9980.289064075221,3,New customers - onboarding offers
+777,45,10,391822.332104751,0,Champions - reward & upsell
+778,238,1,3409.855716035606,1,At risk / lost - win-back campaign
+779,232,4,10580.69751643588,1,At risk / lost - win-back campaign
+780,18,35,152857.76596295496,0,Champions - reward & upsell
+781,24,7,27535.642165397257,2,Regulars - loyalty programme
+782,22,1,1883.8764369880923,3,New customers - onboarding offers
+783,251,2,4879.151335187569,1,At risk / lost - win-back campaign
+784,2,10,34320.39465665324,2,Regulars - loyalty programme
+785,22,2,6450.719219234412,3,New customers - onboarding offers
+786,14,10,23638.13879188495,2,Regulars - loyalty programme
+787,17,37,146049.12328297805,0,Champions - reward & upsell
+788,250,5,13999.510474507802,1,At risk / lost - win-back campaign
+789,15,2,6048.997381841953,3,New customers - onboarding offers
+790,79,6,10928.653390202333,2,Regulars - loyalty programme
+791,15,23,102448.31245594172,0,Champions - reward & upsell
+792,314,1,2438.4959173608163,1,At risk / lost - win-back campaign
+793,32,1,4536.553200891376,3,New customers - onboarding offers
+794,51,4,10135.21137735834,2,Regulars - loyalty programme
+795,7,6,17116.788228448928,2,Regulars - loyalty programme
+796,228,4,10727.010231950444,1,At risk / lost - win-back campaign
+797,33,1,5118.43593954647,3,New customers - onboarding offers
+798,5,2,5438.228559914094,3,New customers - onboarding offers
+799,46,8,23944.228098856212,2,Regulars - loyalty programme
+800,2,16,68752.02753962835,0,Champions - reward & upsell
+801,7,2,5232.703369135486,3,New customers - onboarding offers
+802,9,2,7168.153283516642,3,New customers - onboarding offers
+803,230,3,5834.454491350401,1,At risk / lost - win-back campaign
+804,8,34,164716.7241011157,0,Champions - reward & upsell
+805,12,33,133281.9968230252,0,Champions - reward & upsell
+806,28,1,2534.8911339241545,3,New customers - onboarding offers
+807,327,4,8772.207396571444,1,At risk / lost - win-back campaign
+808,251,5,11001.49120600175,1,At risk / lost - win-back campaign
+809,234,3,7593.679460967067,1,At risk / lost - win-back campaign
+810,292,2,6431.792128396347,1,At risk / lost - win-back campaign
+811,279,1,1782.9799180371442,1,At risk / lost - win-back campaign
+812,22,1,1976.267521034514,3,New customers - onboarding offers
+813,22,1,2889.1560199490027,3,New customers - onboarding offers
+814,363,1,1543.428488758615,1,At risk / lost - win-back campaign
+815,65,6,20022.00199806388,2,Regulars - loyalty programme
+816,225,4,10526.364378164548,1,At risk / lost - win-back campaign
+817,71,9,19043.798017686655,2,Regulars - loyalty programme
+818,231,3,6322.774301679043,1,At risk / lost - win-back campaign
+819,1,2,6250.886151090385,3,New customers - onboarding offers
+820,12,11,29730.9801665488,2,Regulars - loyalty programme
+821,60,5,17125.070979825417,2,Regulars - loyalty programme
+822,89,6,137819.49659002273,2,Regulars - loyalty programme
+823,247,4,10841.163739846224,1,At risk / lost - win-back campaign
+824,8,10,24893.421379261647,2,Regulars - loyalty programme
+825,5,33,168318.60170547516,0,Champions - reward & upsell
+826,8,24,108282.6616392209,0,Champions - reward & upsell
+827,62,7,20647.296742081264,2,Regulars - loyalty programme
+828,11,2,8287.531011787949,3,New customers - onboarding offers
+829,1,2,4570.575261225749,3,New customers - onboarding offers
+830,6,2,2989.362759978077,3,New customers - onboarding offers
+831,51,7,20570.899742870057,2,Regulars - loyalty programme
+832,1,15,62800.252098305784,0,Champions - reward & upsell
+833,15,2,7732.711530886025,3,New customers - onboarding offers
+834,76,5,21806.80317795157,2,Regulars - loyalty programme
+835,3,25,124271.97885384582,0,Champions - reward & upsell
+836,86,6,10823.903891292077,1,At risk / lost - win-back campaign
+837,58,15,59138.2759392934,2,Regulars - loyalty programme
+838,230,4,11136.203569303965,1,At risk / lost - win-back campaign
+839,31,1,2169.481865977511,3,New customers - onboarding offers
+840,6,1,1695.6416769508398,3,New customers - onboarding offers
+841,221,2,4680.346431971435,1,At risk / lost - win-back campaign
+842,5,10,26286.586062046095,2,Regulars - loyalty programme
+843,15,1,2225.7777427730985,3,New customers - onboarding offers
+844,20,7,24107.52829907937,2,Regulars - loyalty programme
+845,28,1,1113.0758563317816,3,New customers - onboarding offers
+846,10,7,22547.624909369162,2,Regulars - loyalty programme
+847,18,5,14193.631217766053,2,Regulars - loyalty programme
+848,1,32,147521.83623965186,0,Champions - reward & upsell
+849,9,37,172434.11961974116,0,Champions - reward & upsell
+850,33,6,14377.924775070203,2,Regulars - loyalty programme
+851,218,4,13782.427909790713,1,At risk / lost - win-back campaign
+852,11,7,176224.12215004378,0,Champions - reward & upsell
+853,53,4,11491.537468535655,2,Regulars - loyalty programme
+854,8,18,86513.4238545822,0,Champions - reward & upsell
+855,88,4,13941.132674565668,1,At risk / lost - win-back campaign
+856,13,10,18922.025689094025,2,Regulars - loyalty programme
+857,17,1,2830.278730846667,3,New customers - onboarding offers
+858,30,1,1859.7007233801896,3,New customers - onboarding offers
+859,27,12,368940.4946823779,0,Champions - reward & upsell
+860,55,8,25425.29628732941,2,Regulars - loyalty programme
+861,253,5,25061.629110932274,1,At risk / lost - win-back campaign
+862,289,1,1988.6028298110907,1,At risk / lost - win-back campaign
+863,6,2,5033.52808555582,3,New customers - onboarding offers
+864,4,2,4191.621225770817,3,New customers - onboarding offers
+865,102,4,10546.815167198267,1,At risk / lost - win-back campaign
+866,65,4,5538.049682286688,1,At risk / lost - win-back campaign
+867,22,2,4915.083429730143,3,New customers - onboarding offers
+868,55,4,10408.246068912587,2,Regulars - loyalty programme
+869,270,1,6312.407999106817,1,At risk / lost - win-back campaign
+870,15,11,36432.38628043981,2,Regulars - loyalty programme
+871,91,14,410771.2224252161,0,Champions - reward & upsell
+872,21,15,78333.43563641186,0,Champions - reward & upsell
+873,9,2,2423.8722933420013,3,New customers - onboarding offers
+874,7,30,136947.64004204975,0,Champions - reward & upsell
+875,227,4,13175.823801045553,1,At risk / lost - win-back campaign
+876,268,1,1195.482189547114,1,At risk / lost - win-back campaign
+877,1,1,1327.0263139118804,3,New customers - onboarding offers
+878,18,34,121121.73545057556,0,Champions - reward & upsell
+879,114,4,9237.634409040787,1,At risk / lost - win-back campaign
+880,6,8,23818.327077600683,2,Regulars - loyalty programme
+881,9,5,18735.509963408243,2,Regulars - loyalty programme
+882,285,3,7219.652460213827,1,At risk / lost - win-back campaign
+883,31,11,36767.74701192619,2,Regulars - loyalty programme
+884,10,2,4205.811321337658,3,New customers - onboarding offers
+885,31,2,5790.217117481623,3,New customers - onboarding offers
+886,76,8,24497.36811207216,2,Regulars - loyalty programme
+887,40,6,14594.070079374664,2,Regulars - loyalty programme
+888,269,3,13362.938340051654,1,At risk / lost - win-back campaign
+889,2,2,3844.1647521269124,3,New customers - onboarding offers
+890,10,34,130605.15756999051,0,Champions - reward & upsell
+891,31,7,20138.73851350475,2,Regulars - loyalty programme
+892,23,2,5179.550233466891,3,New customers - onboarding offers
+893,234,3,8553.467778358938,1,At risk / lost - win-back campaign
+894,285,5,11762.497072733622,1,At risk / lost - win-back campaign
+895,2,23,94221.28851378094,0,Champions - reward & upsell
+896,28,6,18122.66342879239,2,Regulars - loyalty programme
+897,15,14,333045.8519212344,0,Champions - reward & upsell
+898,111,4,13486.667528886761,1,At risk / lost - win-back campaign
+899,5,6,16052.218287140236,2,Regulars - loyalty programme
+900,10,32,155102.79229019227,0,Champions - reward & upsell
+901,18,15,78309.7613303009,0,Champions - reward & upsell
+902,17,6,207468.8157889889,0,Champions - reward & upsell
+903,24,2,6862.623544814323,3,New customers - onboarding offers
+904,8,30,149030.0020019905,0,Champions - reward & upsell
+905,217,3,9248.911870517935,1,At risk / lost - win-back campaign
+906,56,9,28675.533809855046,2,Regulars - loyalty programme
+907,237,2,4472.899031186034,1,At risk / lost - win-back campaign
+908,1,21,88182.92765017795,0,Champions - reward & upsell
+909,267,5,17398.23622610103,1,At risk / lost - win-back campaign
+910,42,34,146601.8687603008,0,Champions - reward & upsell
+911,6,12,382930.84898939414,0,Champions - reward & upsell
+912,221,5,18424.99253728688,1,At risk / lost - win-back campaign
+913,44,20,83454.98124689363,0,Champions - reward & upsell
+914,238,3,8230.827044739446,1,At risk / lost - win-back campaign
+915,295,3,7296.849792153364,1,At risk / lost - win-back campaign
+916,22,1,2803.64482956491,3,New customers - onboarding offers
+917,5,30,133977.3876659778,0,Champions - reward & upsell
+918,67,10,22228.235327233524,2,Regulars - loyalty programme
+919,350,1,3212.0779715117105,1,At risk / lost - win-back campaign
+920,297,1,4269.005013711281,1,At risk / lost - win-back campaign
+921,21,6,12849.296655662763,2,Regulars - loyalty programme
+922,27,1,2544.5064305174324,3,New customers - onboarding offers
+923,247,3,4706.695564122028,1,At risk / lost - win-back campaign
+924,79,8,16260.308476684804,2,Regulars - loyalty programme
+925,21,2,6185.580695282377,3,New customers - onboarding offers
+926,14,9,33513.95384034142,2,Regulars - loyalty programme
+927,216,4,10663.34381502042,1,At risk / lost - win-back campaign
+928,27,8,24638.66688030143,2,Regulars - loyalty programme
+929,221,5,12985.356588103885,1,At risk / lost - win-back campaign
+930,336,2,2827.632115414448,1,At risk / lost - win-back campaign
+931,33,1,2754.86544438997,3,New customers - onboarding offers
+932,250,2,5407.175479889037,1,At risk / lost - win-back campaign
+933,101,4,11031.610945567789,1,At risk / lost - win-back campaign
+934,3,2,8596.828443783703,3,New customers - onboarding offers
+935,6,33,144501.79795201562,0,Champions - reward & upsell
+936,234,4,9976.432918962815,1,At risk / lost - win-back campaign
+937,20,11,48213.30797543854,2,Regulars - loyalty programme
+938,251,2,4485.100564942259,1,At risk / lost - win-back campaign
+939,8,20,100245.51167253587,0,Champions - reward & upsell
+940,25,2,2836.511654452421,3,New customers - onboarding offers
+941,25,8,25577.98800945747,2,Regulars - loyalty programme
+942,25,10,26194.676631553073,2,Regulars - loyalty programme
+943,26,1,4205.168760359138,3,New customers - onboarding offers
+944,12,11,35038.73186276211,2,Regulars - loyalty programme
+945,50,10,51472.65164826549,2,Regulars - loyalty programme
+946,9,9,26688.48454330929,2,Regulars - loyalty programme
+947,24,11,290532.4692618528,0,Champions - reward & upsell
+948,30,1,5760.136320364419,3,New customers - onboarding offers
+949,42,9,27547.511489801484,2,Regulars - loyalty programme
+950,329,1,1180.4117724004545,1,At risk / lost - win-back campaign
+951,62,5,14493.42225213358,2,Regulars - loyalty programme
+952,19,2,6401.827527722347,3,New customers - onboarding offers
+953,6,2,4925.9219578479915,3,New customers - onboarding offers
+954,304,1,2699.243164508474,1,At risk / lost - win-back campaign
+955,350,1,1631.4867719555293,1,At risk / lost - win-back campaign
+956,51,7,18785.44197026392,2,Regulars - loyalty programme
+957,235,4,8560.448859431444,1,At risk / lost - win-back campaign
+958,4,13,379321.90262287797,0,Champions - reward & upsell
+959,32,34,174080.58371181283,0,Champions - reward & upsell
+960,222,5,11249.975536599657,1,At risk / lost - win-back campaign
+961,24,21,93963.71457799798,0,Champions - reward & upsell
+962,18,9,27058.291364817847,2,Regulars - loyalty programme
+963,20,1,3256.598554599615,3,New customers - onboarding offers
+964,220,2,7087.148302399151,1,At risk / lost - win-back campaign
+965,317,4,11183.220998270535,1,At risk / lost - win-back campaign
+966,232,5,17147.67541764422,1,At risk / lost - win-back campaign
+967,2,10,236651.4405893117,0,Champions - reward & upsell
+968,38,10,23608.016074388106,2,Regulars - loyalty programme
+969,33,1,1395.3075259220927,3,New customers - onboarding offers
+970,40,12,305822.0726004717,0,Champions - reward & upsell
+971,222,4,15522.765972858573,1,At risk / lost - win-back campaign
+972,12,11,29183.263148679445,2,Regulars - loyalty programme
+973,19,1,4706.985198792109,3,New customers - onboarding offers
+974,273,5,12492.89680519766,1,At risk / lost - win-back campaign
+975,30,5,17709.882422178627,2,Regulars - loyalty programme
+976,1,2,4050.4094711132784,3,New customers - onboarding offers
+977,29,9,29411.707208349137,2,Regulars - loyalty programme
+978,228,4,12035.401882638784,1,At risk / lost - win-back campaign
+979,38,8,24321.812905303006,2,Regulars - loyalty programme
+980,17,30,124633.98485036555,0,Champions - reward & upsell
+981,259,3,10489.058033286674,1,At risk / lost - win-back campaign
+982,65,9,29174.387500808807,2,Regulars - loyalty programme
+983,17,1,2438.518728270078,3,New customers - onboarding offers
+984,58,7,21652.326613041478,2,Regulars - loyalty programme
+985,6,1,1855.4746695910287,3,New customers - onboarding offers
+986,326,1,4437.054606263205,1,At risk / lost - win-back campaign
+987,257,4,10741.993817445364,1,At risk / lost - win-back campaign
+988,226,3,8430.586096948291,1,At risk / lost - win-back campaign
+989,22,2,11225.464538946728,3,New customers - onboarding offers
+990,1,11,33174.62731718054,0,Champions - reward & upsell
+991,340,4,15251.813557471982,1,At risk / lost - win-back campaign
+992,330,2,5290.382633840391,1,At risk / lost - win-back campaign
+993,30,7,18912.380758655512,2,Regulars - loyalty programme
+994,69,9,24428.882776058348,2,Regulars - loyalty programme
+995,3,11,316473.2633770743,0,Champions - reward & upsell
+996,9,9,20612.018628861762,2,Regulars - loyalty programme
+997,6,15,84906.23297607382,0,Champions - reward & upsell
+998,8,34,133459.1624822297,0,Champions - reward & upsell
+999,67,10,32525.313317686396,2,Regulars - loyalty programme
+1000,31,1,3976.464504681453,3,New customers - onboarding offers
+1001,226,3,6151.998639382022,1,At risk / lost - win-back campaign
+1002,7,11,27974.568034513886,2,Regulars - loyalty programme
+1003,224,1,2559.46792175463,1,At risk / lost - win-back campaign
+1004,7,38,173184.02109474572,0,Champions - reward & upsell
+1005,11,7,15741.539739629785,2,Regulars - loyalty programme
+1006,8,4,16545.261405966754,2,Regulars - loyalty programme
+1007,294,2,8918.368722506184,1,At risk / lost - win-back campaign
+1008,21,1,3826.309031041272,3,New customers - onboarding offers
+1009,2,11,29644.95751664643,2,Regulars - loyalty programme
+1010,27,1,5133.353848060687,3,New customers - onboarding offers
+1011,28,1,1679.6051718279462,3,New customers - onboarding offers
+1012,9,9,33163.088738321945,2,Regulars - loyalty programme
+1013,3,2,6106.092084263319,3,New customers - onboarding offers
+1014,217,5,12338.428271300845,1,At risk / lost - win-back campaign
+1015,304,2,6579.041485361113,1,At risk / lost - win-back campaign
+1016,233,5,12515.905997737213,1,At risk / lost - win-back campaign
+1017,1,19,70002.4089041615,0,Champions - reward & upsell
+1018,51,10,28682.91821218264,2,Regulars - loyalty programme
+1019,244,1,2407.1524735581625,1,At risk / lost - win-back campaign
+1020,24,9,26126.99172784632,2,Regulars - loyalty programme
+1021,286,3,6460.976625698097,1,At risk / lost - win-back campaign
+1022,3,8,29119.811526893485,2,Regulars - loyalty programme
+1023,76,5,17409.07607105598,2,Regulars - loyalty programme
+1024,218,2,2125.163269390301,1,At risk / lost - win-back campaign
+1025,19,9,33947.27903111528,2,Regulars - loyalty programme
+1026,30,11,28416.594960029073,2,Regulars - loyalty programme
+1027,21,9,21461.710104185375,2,Regulars - loyalty programme
+1028,330,1,1667.1735009868098,1,At risk / lost - win-back campaign
+1029,19,2,3273.5605845828954,3,New customers - onboarding offers
+1030,9,1,2187.223107630491,3,New customers - onboarding offers
+1031,16,9,23346.50427019026,2,Regulars - loyalty programme
+1032,285,2,4658.161064613002,1,At risk / lost - win-back campaign
+1033,16,6,10842.98522524039,2,Regulars - loyalty programme
+1034,37,11,24187.471934910154,2,Regulars - loyalty programme
+1035,254,3,8733.28372645593,1,At risk / lost - win-back campaign
+1036,33,10,26912.9935219436,2,Regulars - loyalty programme
+1037,222,4,10832.777898549344,1,At risk / lost - win-back campaign
+1038,110,4,11428.00468007129,1,At risk / lost - win-back campaign
+1039,21,1,2813.8589425527252,3,New customers - onboarding offers
+1040,221,4,15979.752422864643,1,At risk / lost - win-back campaign
+1041,31,1,6347.738531165365,3,New customers - onboarding offers
+1042,275,4,13618.7565387695,1,At risk / lost - win-back campaign
+1043,263,4,14105.323115056835,1,At risk / lost - win-back campaign
+1044,3,17,73093.92204251494,0,Champions - reward & upsell
+1045,9,9,29465.341429986314,2,Regulars - loyalty programme
+1046,324,1,1591.660880823037,1,At risk / lost - win-back campaign
+1047,233,4,7670.604222364057,1,At risk / lost - win-back campaign
+1048,1,2,4644.680053985371,3,New customers - onboarding offers
+1049,237,4,10151.570606688756,1,At risk / lost - win-back campaign
+1050,15,7,22288.745605587214,2,Regulars - loyalty programme
+1051,26,4,13035.257484520514,2,Regulars - loyalty programme
+1052,6,9,22429.145482217828,2,Regulars - loyalty programme
+1053,3,1,1524.573454640321,3,New customers - onboarding offers
+1054,11,10,30457.054911175164,2,Regulars - loyalty programme
+1055,22,2,3294.3752214100978,3,New customers - onboarding offers
+1056,257,2,5008.090099250925,1,At risk / lost - win-back campaign
+1057,9,10,230154.25370041578,0,Champions - reward & upsell
+1058,30,7,17395.816902945637,2,Regulars - loyalty programme
+1059,2,6,17930.131666100897,2,Regulars - loyalty programme
+1060,53,11,36592.03680993384,2,Regulars - loyalty programme
+1061,15,2,3668.6357334035147,3,New customers - onboarding offers
+1062,11,2,4503.749798190016,3,New customers - onboarding offers
+1063,14,2,4970.769535502713,3,New customers - onboarding offers
+1064,1,35,146304.39201396177,0,Champions - reward & upsell
+1065,23,11,36170.61906147125,2,Regulars - loyalty programme
+1066,28,1,1766.450758138739,3,New customers - onboarding offers
+1067,15,21,107013.86686658803,0,Champions - reward & upsell
+1068,6,6,20499.865628145115,2,Regulars - loyalty programme
+1069,228,4,11284.679636371975,1,At risk / lost - win-back campaign
+1070,13,11,27354.618511847566,2,Regulars - loyalty programme
+1071,225,4,11955.919066467239,1,At risk / lost - win-back campaign
+1072,30,9,28904.69080260805,2,Regulars - loyalty programme
+1073,239,2,4946.797119318679,1,At risk / lost - win-back campaign
+1074,35,1,3641.085523636534,3,New customers - onboarding offers
+1075,253,5,23454.28198999202,1,At risk / lost - win-back campaign
+1076,24,1,1669.4986351664982,3,New customers - onboarding offers
+1077,22,5,11106.452679644603,2,Regulars - loyalty programme
+1078,292,5,15902.176666036188,1,At risk / lost - win-back campaign
+1079,240,3,7281.913316745298,1,At risk / lost - win-back campaign
+1080,245,3,6587.692951079868,1,At risk / lost - win-back campaign
+1081,18,5,8341.144693427439,2,Regulars - loyalty programme
+1082,1,2,3453.5987016594845,3,New customers - onboarding offers
+1083,277,5,12245.316914937206,1,At risk / lost - win-back campaign
+1084,25,8,237422.4287985242,0,Champions - reward & upsell
+1085,101,6,13134.785355408148,1,At risk / lost - win-back campaign
+1086,82,4,7379.660483817708,1,At risk / lost - win-back campaign
+1087,242,2,3859.453960317501,1,At risk / lost - win-back campaign
+1088,5,9,249728.08353945176,0,Champions - reward & upsell
+1089,65,7,11262.344997447748,2,Regulars - loyalty programme
+1090,8,10,380678.3697632799,0,Champions - reward & upsell
+1091,15,1,2833.4924672704483,3,New customers - onboarding offers
+1092,19,7,18770.408733978275,2,Regulars - loyalty programme
+1093,9,5,15137.815378487681,2,Regulars - loyalty programme
+1094,6,32,124227.36486075184,0,Champions - reward & upsell
+1095,4,2,3880.8373820220054,3,New customers - onboarding offers
+1096,31,5,16470.417852753002,2,Regulars - loyalty programme
+1097,232,4,10382.828583259388,1,At risk / lost - win-back campaign
+1098,113,5,12292.056128651937,1,At risk / lost - win-back campaign
+1099,10,27,119162.27636992547,0,Champions - reward & upsell
+1100,63,6,167856.01449597673,2,Regulars - loyalty programme
+1101,21,11,25970.760760611982,2,Regulars - loyalty programme
+1102,6,11,28317.767125327955,2,Regulars - loyalty programme
+1103,280,5,9499.146718508526,1,At risk / lost - win-back campaign
+1104,29,1,1660.197215995268,3,New customers - onboarding offers
+1105,318,1,1546.473507407149,1,At risk / lost - win-back campaign
+1106,2,1,1567.350714569916,3,New customers - onboarding offers
+1107,5,34,151204.26998459702,0,Champions - reward & upsell
+1108,32,7,18540.400586120624,2,Regulars - loyalty programme
+1109,227,1,1856.5804596932733,1,At risk / lost - win-back campaign
+1110,21,2,5600.276921307379,3,New customers - onboarding offers
+1111,233,5,11600.426334301077,1,At risk / lost - win-back campaign
+1112,20,7,17419.766397636908,2,Regulars - loyalty programme
+1113,300,4,9548.618041794034,1,At risk / lost - win-back campaign
+1114,50,8,22312.677256978743,2,Regulars - loyalty programme
+1115,28,9,22308.15260091442,2,Regulars - loyalty programme
+1116,70,4,15873.855182336996,2,Regulars - loyalty programme
+1117,19,10,26689.116073096946,2,Regulars - loyalty programme
+1118,13,8,20705.37109208821,2,Regulars - loyalty programme
+1119,229,5,14754.261950097803,1,At risk / lost - win-back campaign
+1120,12,11,37742.864642343164,2,Regulars - loyalty programme
+1121,37,10,25338.738103861073,2,Regulars - loyalty programme
+1122,10,2,1987.393242376665,3,New customers - onboarding offers
+1123,2,18,88085.34003409023,0,Champions - reward & upsell
+1124,2,31,134354.58757242814,0,Champions - reward & upsell
+1125,3,2,2479.524480773631,3,New customers - onboarding offers
+1126,4,2,5665.645403505405,3,New customers - onboarding offers
+1127,18,1,2015.537856186585,3,New customers - onboarding offers
+1128,23,1,5043.490519035399,3,New customers - onboarding offers
+1129,50,4,9175.435784947353,2,Regulars - loyalty programme
+1130,6,5,12082.469380103468,2,Regulars - loyalty programme
+1131,61,7,16860.941074233146,2,Regulars - loyalty programme
+1132,247,1,2300.3362384089132,1,At risk / lost - win-back campaign
+1133,67,8,274003.79933270795,0,Champions - reward & upsell
+1134,10,29,139762.69989805957,0,Champions - reward & upsell
+1135,12,32,139245.17261716374,0,Champions - reward & upsell
+1136,27,8,24954.592737186034,2,Regulars - loyalty programme
+1137,32,1,1850.2131712926457,3,New customers - onboarding offers
+1138,75,28,114546.64082133437,0,Champions - reward & upsell
+1139,23,6,157158.88608062462,2,Regulars - loyalty programme
+1140,217,2,6837.476993138287,1,At risk / lost - win-back campaign
+1141,28,5,198691.96033837012,2,Regulars - loyalty programme
+1142,37,7,19446.963896603364,2,Regulars - loyalty programme
+1143,20,11,189516.15595885378,0,Champions - reward & upsell
+1144,237,5,12149.970743219037,1,At risk / lost - win-back campaign
+1145,30,2,5034.747932670762,3,New customers - onboarding offers
+1146,20,5,14027.083653033735,2,Regulars - loyalty programme
+1147,20,7,25206.42771892831,2,Regulars - loyalty programme
+1148,314,2,2698.4580987563154,1,At risk / lost - win-back campaign
+1149,28,28,154873.33890507862,0,Champions - reward & upsell
+1150,357,1,1769.801440627111,1,At risk / lost - win-back campaign
+1151,246,4,8123.757130388525,1,At risk / lost - win-back campaign
+1152,15,9,23481.321903811986,2,Regulars - loyalty programme
+1153,301,1,2301.257484432752,1,At risk / lost - win-back campaign
+1154,141,5,15075.325336629241,1,At risk / lost - win-back campaign
+1155,42,10,32236.40869923991,2,Regulars - loyalty programme
+1156,309,4,9002.32226421525,1,At risk / lost - win-back campaign
+1157,22,20,107022.59222445061,0,Champions - reward & upsell
+1158,236,4,11357.922269141378,1,At risk / lost - win-back campaign
+1159,27,1,4658.9996991553335,3,New customers - onboarding offers
+1160,10,1,2755.8136090019857,3,New customers - onboarding offers
+1161,242,5,13039.817999230669,1,At risk / lost - win-back campaign
+1162,11,9,30692.234685127012,2,Regulars - loyalty programme
+1163,25,1,2487.5769927367796,3,New customers - onboarding offers
+1164,12,7,24814.78345335171,2,Regulars - loyalty programme
+1165,45,7,21064.075800401886,2,Regulars - loyalty programme
+1166,4,24,100305.72424585265,0,Champions - reward & upsell
+1167,17,22,101366.26215452801,0,Champions - reward & upsell
+1168,20,1,2553.3469299851745,3,New customers - onboarding offers
+1169,14,8,17547.65755683746,2,Regulars - loyalty programme
+1170,313,1,2737.558704623962,1,At risk / lost - win-back campaign
+1171,41,9,23068.591518809153,2,Regulars - loyalty programme
+1172,18,14,312103.97030524316,0,Champions - reward & upsell
+1173,276,3,9208.704093594271,1,At risk / lost - win-back campaign
+1174,6,27,130369.92366523333,0,Champions - reward & upsell
+1175,25,7,19440.040933832628,2,Regulars - loyalty programme
+1176,362,1,3310.9908211121838,1,At risk / lost - win-back campaign
+1177,71,11,38939.75323820464,2,Regulars - loyalty programme
+1178,12,9,21850.34489810048,2,Regulars - loyalty programme
+1179,37,10,25409.78123066741,2,Regulars - loyalty programme
+1180,24,1,2778.9319781890367,3,New customers - onboarding offers
+1181,29,28,134856.70776928723,0,Champions - reward & upsell
+1182,37,11,24160.010997176334,2,Regulars - loyalty programme
+1183,2,10,32687.755190755823,2,Regulars - loyalty programme
+1184,13,1,2416.968396358009,3,New customers - onboarding offers
+1185,343,1,2195.049308877994,1,At risk / lost - win-back campaign
+1186,243,1,4650.241264364232,1,At risk / lost - win-back campaign
+1187,148,4,5172.204470309812,1,At risk / lost - win-back campaign
+1188,23,27,123613.30083281819,0,Champions - reward & upsell
+1189,11,21,88580.16002218447,0,Champions - reward & upsell
+1190,13,22,99139.16219165684,0,Champions - reward & upsell
+1191,2,1,2324.169911539928,3,New customers - onboarding offers
+1192,248,4,13799.237734996497,1,At risk / lost - win-back campaign
+1193,83,6,14808.282007406504,2,Regulars - loyalty programme
+1194,290,2,5110.8354581782805,1,At risk / lost - win-back campaign
+1195,113,4,11917.69874639867,1,At risk / lost - win-back campaign
+1196,9,38,158167.2919276684,0,Champions - reward & upsell
+1197,7,8,21662.451329370997,2,Regulars - loyalty programme
+1198,14,17,90462.77884417257,0,Champions - reward & upsell
+1199,91,8,17702.1366196706,2,Regulars - loyalty programme
+1200,234,3,9047.902199505039,1,At risk / lost - win-back campaign
+1201,261,4,13914.446059482701,1,At risk / lost - win-back campaign
+1202,299,3,9802.904650069648,1,At risk / lost - win-back campaign
+1203,54,5,9348.933411970494,2,Regulars - loyalty programme
+1204,9,31,139646.0989069231,0,Champions - reward & upsell
+1205,3,8,22275.49609228896,2,Regulars - loyalty programme
+1206,80,8,19602.106165158042,2,Regulars - loyalty programme
+1207,70,4,8487.869029293282,1,At risk / lost - win-back campaign
+1208,3,1,5557.370483039638,3,New customers - onboarding offers
+1209,247,2,6636.768864323798,1,At risk / lost - win-back campaign
+1210,42,10,22540.362522176558,2,Regulars - loyalty programme
+1211,47,5,22996.055738806434,2,Regulars - loyalty programme
+1212,24,2,6002.991780281753,3,New customers - onboarding offers
+1213,38,5,12350.867625406972,2,Regulars - loyalty programme
+1214,16,4,10488.772666820732,2,Regulars - loyalty programme
+1215,34,16,68476.64844850797,0,Champions - reward & upsell
+1216,33,11,296192.27152283513,0,Champions - reward & upsell
+1217,42,4,8230.681746733611,2,Regulars - loyalty programme
+1218,18,5,11495.779685369815,2,Regulars - loyalty programme
+1219,317,1,1624.646639738063,1,At risk / lost - win-back campaign
+1220,8,9,16710.65614982335,2,Regulars - loyalty programme
+1221,218,2,4970.533590887031,1,At risk / lost - win-back campaign
+1222,23,11,23791.18711371844,2,Regulars - loyalty programme
+1223,326,3,8710.83151857487,1,At risk / lost - win-back campaign
+1224,324,1,2610.6117147904743,1,At risk / lost - win-back campaign
+1225,123,4,8899.889175470249,1,At risk / lost - win-back campaign
+1226,4,1,5303.587694266766,3,New customers - onboarding offers
+1227,2,8,25737.071872136,2,Regulars - loyalty programme
+1228,226,3,7409.820687519359,1,At risk / lost - win-back campaign
+1229,241,3,13153.393062076677,1,At risk / lost - win-back campaign
+1230,1,2,5590.931627761909,3,New customers - onboarding offers
+1231,18,2,7297.710411541109,3,New customers - onboarding offers
+1232,18,2,4607.848588509771,3,New customers - onboarding offers
+1233,14,37,187916.54421457273,0,Champions - reward & upsell
+1234,8,11,28241.475005842472,2,Regulars - loyalty programme
+1235,46,8,16401.4330126457,2,Regulars - loyalty programme
+1236,21,23,104644.29910354609,0,Champions - reward & upsell
+1237,14,2,4698.764460246792,3,New customers - onboarding offers
+1238,271,3,4755.794691673718,1,At risk / lost - win-back campaign
+1239,225,4,7437.915404040152,1,At risk / lost - win-back campaign
+1240,6,11,27564.459307396508,2,Regulars - loyalty programme
+1241,75,7,26260.420799789463,2,Regulars - loyalty programme
+1242,4,36,150454.82325700167,0,Champions - reward & upsell
+1243,23,9,259991.4723623749,0,Champions - reward & upsell
+1244,4,25,97723.01964348031,0,Champions - reward & upsell
+1245,271,1,1303.7702488743523,1,At risk / lost - win-back campaign
+1246,246,1,3575.7093564529755,1,At risk / lost - win-back campaign
+1247,8,11,39685.89861813884,2,Regulars - loyalty programme
+1248,300,2,6025.464545367373,1,At risk / lost - win-back campaign
+1249,12,6,14395.181702609476,2,Regulars - loyalty programme
+1250,284,3,12758.72608066816,1,At risk / lost - win-back campaign
+1251,24,23,92266.73304961772,0,Champions - reward & upsell
+1252,235,2,7084.3721820571345,1,At risk / lost - win-back campaign
+1253,40,7,23755.87660935199,2,Regulars - loyalty programme
+1254,14,10,30939.16751068925,2,Regulars - loyalty programme
+1255,269,3,10661.950457613653,1,At risk / lost - win-back campaign
+1256,242,4,12877.686814643395,1,At risk / lost - win-back campaign
+1257,80,4,7447.2069846258255,1,At risk / lost - win-back campaign
+1258,43,18,82691.8242585598,0,Champions - reward & upsell
+1259,2,2,6769.517249256005,3,New customers - onboarding offers
+1260,282,4,9789.113738180256,1,At risk / lost - win-back campaign
+1261,338,1,3764.9541418130507,1,At risk / lost - win-back campaign
+1262,228,4,11107.234412401907,1,At risk / lost - win-back campaign
+1263,7,8,28891.311304028204,2,Regulars - loyalty programme
+1264,35,1,1432.518808374099,3,New customers - onboarding offers
+1265,17,12,252905.14693546464,0,Champions - reward & upsell
+1266,7,1,6016.634512468803,3,New customers - onboarding offers
+1267,266,4,11949.110922372107,1,At risk / lost - win-back campaign
+1268,9,2,6110.8885223640955,3,New customers - onboarding offers
+1269,217,1,2614.830146657433,1,At risk / lost - win-back campaign
+1270,22,2,6436.273524827912,3,New customers - onboarding offers
+1271,12,2,5244.90083756423,3,New customers - onboarding offers
+1272,2,9,25660.47015440743,2,Regulars - loyalty programme
+1273,24,1,2480.723817249096,3,New customers - onboarding offers
+1274,2,2,11190.751255851708,3,New customers - onboarding offers
+1275,340,1,6077.619577498814,1,At risk / lost - win-back campaign
+1276,11,2,6150.912602876269,3,New customers - onboarding offers
+1277,24,1,5058.432207901634,3,New customers - onboarding offers
+1278,22,20,87624.31907880347,0,Champions - reward & upsell
+1279,77,4,9400.781223754739,1,At risk / lost - win-back campaign
+1280,285,2,4022.4004741966824,1,At risk / lost - win-back campaign
+1281,19,1,1711.6385538456207,3,New customers - onboarding offers
+1282,67,7,20580.26027138156,2,Regulars - loyalty programme
+1283,93,5,13511.115811600812,1,At risk / lost - win-back campaign
+1284,245,1,1347.2270588916658,1,At risk / lost - win-back campaign
+1285,8,1,2846.5363415950646,3,New customers - onboarding offers
+1286,10,2,4909.264927090335,3,New customers - onboarding offers
+1287,278,5,12244.854445658735,1,At risk / lost - win-back campaign
+1288,2,35,148513.28744766992,0,Champions - reward & upsell
+1289,331,1,3586.3504694648936,1,At risk / lost - win-back campaign
+1290,20,2,6449.866356844038,3,New customers - onboarding offers
+1291,218,5,17184.00707307153,1,At risk / lost - win-back campaign
+1292,26,1,3541.0084846140826,3,New customers - onboarding offers
+1293,5,2,7827.496796522653,3,New customers - onboarding offers
+1294,3,10,23679.226946167004,2,Regulars - loyalty programme
+1295,9,8,224910.94996402282,0,Champions - reward & upsell
+1296,244,4,13449.133846408859,1,At risk / lost - win-back campaign
+1297,15,7,23755.698376681572,2,Regulars - loyalty programme
+1298,5,23,94419.38622947637,0,Champions - reward & upsell
+1299,42,11,24568.672258600218,2,Regulars - loyalty programme
+1300,281,1,3240.6878468676246,1,At risk / lost - win-back campaign
+1301,107,4,11965.848722295543,1,At risk / lost - win-back campaign
+1302,59,6,15718.701739733406,2,Regulars - loyalty programme
+1303,65,5,11880.264143362438,2,Regulars - loyalty programme
+1304,8,39,182555.1006344342,0,Champions - reward & upsell
+1305,224,2,7516.2379262315535,1,At risk / lost - win-back campaign
+1306,5,29,133458.94453305,0,Champions - reward & upsell
+1307,40,8,22075.71793783839,2,Regulars - loyalty programme
+1308,21,23,102053.2411593399,0,Champions - reward & upsell
+1309,18,1,6746.447970761922,3,New customers - onboarding offers
+1310,323,1,2549.6734707237915,1,At risk / lost - win-back campaign
+1311,219,2,2996.0297985850916,1,At risk / lost - win-back campaign
+1312,4,1,2697.8729200221333,3,New customers - onboarding offers
+1313,259,3,5807.489463012247,1,At risk / lost - win-back campaign
+1314,5,5,127711.04702062972,0,Champions - reward & upsell
+1315,273,2,5456.572989317407,1,At risk / lost - win-back campaign
+1316,42,11,29563.19512422834,2,Regulars - loyalty programme
+1317,59,10,21120.11899505213,2,Regulars - loyalty programme
+1318,18,11,23237.452413763036,2,Regulars - loyalty programme
+1319,239,2,7945.86308753993,1,At risk / lost - win-back campaign
+1320,9,29,118215.10093112366,0,Champions - reward & upsell
+1321,36,5,10601.703859712727,2,Regulars - loyalty programme
+1322,11,30,115224.48180582447,0,Champions - reward & upsell
+1323,19,36,157108.3425740849,0,Champions - reward & upsell
+1324,266,5,14362.040677255925,1,At risk / lost - win-back campaign
+1325,274,5,13343.998118666263,1,At risk / lost - win-back campaign
+1326,22,2,7713.488815354698,3,New customers - onboarding offers
+1327,34,1,2548.418280705487,3,New customers - onboarding offers
+1328,65,10,31320.9325991089,2,Regulars - loyalty programme
+1329,26,7,379932.1487912185,0,Champions - reward & upsell
+1330,260,4,18270.155814869613,1,At risk / lost - win-back campaign
+1331,363,1,3594.1645965944963,1,At risk / lost - win-back campaign
+1332,4,17,80004.306978823,0,Champions - reward & upsell
+1333,302,1,4388.546241769829,1,At risk / lost - win-back campaign
+1334,4,24,121242.26452150926,0,Champions - reward & upsell
+1335,64,8,23790.623541781286,2,Regulars - loyalty programme
+1336,339,1,3083.1590910091822,1,At risk / lost - win-back campaign
+1337,23,2,4040.65104884741,3,New customers - onboarding offers
+1338,16,4,7802.13828435532,3,New customers - onboarding offers
+1339,228,1,5860.085670711142,1,At risk / lost - win-back campaign
+1340,15,6,9105.408491745735,2,Regulars - loyalty programme
+1341,235,5,13891.288607852968,1,At risk / lost - win-back campaign
+1342,318,1,1517.8401196925536,1,At risk / lost - win-back campaign
+1343,309,4,7910.20515623746,1,At risk / lost - win-back campaign
+1344,223,4,19831.471200896285,1,At risk / lost - win-back campaign
+1345,25,11,26744.76940089547,2,Regulars - loyalty programme
+1346,40,7,23407.55731040337,2,Regulars - loyalty programme
+1347,20,8,22210.30586106517,2,Regulars - loyalty programme
+1348,22,1,2888.9785126598117,3,New customers - onboarding offers
+1349,219,4,8920.39725909831,1,At risk / lost - win-back campaign
+1350,11,8,23255.504065656187,2,Regulars - loyalty programme
+1351,7,9,30975.912874605398,2,Regulars - loyalty programme
+1352,45,9,23728.10121117116,2,Regulars - loyalty programme
+1353,80,6,26104.057634858866,2,Regulars - loyalty programme
+1354,1,2,3948.215842258626,3,New customers - onboarding offers
+1355,8,1,3012.9580984028157,3,New customers - onboarding offers
+1356,279,2,6239.5934739663735,1,At risk / lost - win-back campaign
+1357,235,5,11937.772422770671,1,At risk / lost - win-back campaign
+1358,295,4,19699.55484428935,1,At risk / lost - win-back campaign
+1359,259,1,4438.8951189209465,1,At risk / lost - win-back campaign
+1360,17,2,7121.003658842416,3,New customers - onboarding offers
+1361,1,10,24316.981254874096,2,Regulars - loyalty programme
+1362,15,2,7357.368567431195,3,New customers - onboarding offers
+1363,49,5,12945.202245952287,2,Regulars - loyalty programme
+1364,278,2,3612.042487151014,1,At risk / lost - win-back campaign
+1365,4,7,23369.82428697462,2,Regulars - loyalty programme
+1366,23,2,5828.945690748088,3,New customers - onboarding offers
+1367,31,1,4478.754283382395,3,New customers - onboarding offers
+1368,24,18,71973.03033608032,0,Champions - reward & upsell
+1369,21,8,24239.778807814622,2,Regulars - loyalty programme
+1370,8,7,20960.364032585443,2,Regulars - loyalty programme
+1371,13,2,3489.938161801976,3,New customers - onboarding offers
+1372,4,23,117548.61189922517,0,Champions - reward & upsell
+1373,35,9,30639.390284337165,2,Regulars - loyalty programme
+1374,10,4,14246.472917138673,2,Regulars - loyalty programme
+1375,11,39,234166.69690868817,0,Champions - reward & upsell
+1376,4,10,29392.917878620243,2,Regulars - loyalty programme
+1377,13,2,5773.684001698083,3,New customers - onboarding offers
+1378,4,35,182909.72158451428,0,Champions - reward & upsell
+1379,25,9,29613.015884477427,2,Regulars - loyalty programme
+1380,6,1,2816.1566535778643,3,New customers - onboarding offers
+1381,131,5,23129.50114611994,1,At risk / lost - win-back campaign
+1382,27,1,3450.5496296291426,3,New customers - onboarding offers
+1383,266,4,15389.785648569228,1,At risk / lost - win-back campaign
+1384,277,5,16499.35876507219,1,At risk / lost - win-back campaign
+1385,34,6,14435.94279090943,2,Regulars - loyalty programme
+1386,266,2,6302.487662799727,1,At risk / lost - win-back campaign
+1387,236,2,3451.3262701855847,1,At risk / lost - win-back campaign
+1388,313,1,2357.9217749960417,1,At risk / lost - win-back campaign
+1389,10,9,23281.14900881475,2,Regulars - loyalty programme
+1390,35,4,17075.14024659247,2,Regulars - loyalty programme
+1391,132,6,10189.150240627589,1,At risk / lost - win-back campaign
+1392,20,2,3112.5859215328237,3,New customers - onboarding offers
+1393,20,2,4722.874091297156,3,New customers - onboarding offers
+1394,310,2,3430.039452082626,1,At risk / lost - win-back campaign
+1395,28,19,96464.7623782536,0,Champions - reward & upsell
+1396,15,10,29858.746538147872,2,Regulars - loyalty programme
+1397,228,5,15329.986776474374,1,At risk / lost - win-back campaign
+1398,2,1,1041.3427986726638,3,New customers - onboarding offers
+1399,11,32,131970.84824133184,0,Champions - reward & upsell
+1400,11,26,122842.27718476902,0,Champions - reward & upsell
+1401,17,5,14728.575687877885,2,Regulars - loyalty programme
+1402,243,5,10485.314912116599,1,At risk / lost - win-back campaign
+1403,24,2,3509.8002564508333,3,New customers - onboarding offers
+1404,68,4,18466.037190508883,2,Regulars - loyalty programme
+1405,265,1,3490.80339179932,1,At risk / lost - win-back campaign
+1406,26,16,93066.3019564876,0,Champions - reward & upsell
+1407,7,20,88666.63148390492,0,Champions - reward & upsell
+1408,89,8,18682.118042745806,2,Regulars - loyalty programme
+1409,103,4,11982.325734402437,1,At risk / lost - win-back campaign
+1410,107,6,19094.56309263027,2,Regulars - loyalty programme
+1411,83,4,8701.424893589605,1,At risk / lost - win-back campaign
+1412,361,1,2230.2042628124173,1,At risk / lost - win-back campaign
+1413,37,7,21448.795108239563,2,Regulars - loyalty programme
+1414,81,11,29291.716732735713,2,Regulars - loyalty programme
+1415,253,5,14502.287966127238,1,At risk / lost - win-back campaign
+1416,33,1,1606.2503657403613,3,New customers - onboarding offers
+1417,7,26,128407.60643598456,0,Champions - reward & upsell
+1418,1,11,284626.08611807146,0,Champions - reward & upsell
+1419,19,1,1593.2630376552243,3,New customers - onboarding offers
+1420,256,4,14390.677255181501,1,At risk / lost - win-back campaign
+1421,13,9,26708.459078272193,2,Regulars - loyalty programme
+1422,2,9,201064.9130347548,0,Champions - reward & upsell
+1423,20,4,10103.638371636727,2,Regulars - loyalty programme
+1424,11,39,165264.78433299516,0,Champions - reward & upsell
+1425,62,4,9608.059147822953,1,At risk / lost - win-back campaign
+1426,66,6,20027.520239155707,2,Regulars - loyalty programme
+1427,13,35,153922.97343046588,0,Champions - reward & upsell
+1428,3,28,136143.5974202778,0,Champions - reward & upsell
+1429,14,10,22604.830062313464,2,Regulars - loyalty programme
+1430,236,5,19349.972422088613,1,At risk / lost - win-back campaign
+1431,55,7,21092.861467063434,2,Regulars - loyalty programme
+1432,3,38,171189.10180093098,0,Champions - reward & upsell
+1433,233,4,9665.912279429214,1,At risk / lost - win-back campaign
+1434,7,15,67645.55562064334,0,Champions - reward & upsell
+1435,8,10,24424.226623847295,2,Regulars - loyalty programme
+1436,26,6,19969.975056212417,2,Regulars - loyalty programme
+1437,11,2,7477.892811495153,3,New customers - onboarding offers
+1438,228,3,10028.526367590657,1,At risk / lost - win-back campaign
+1439,243,5,10402.044720299651,1,At risk / lost - win-back campaign
+1440,244,4,8418.662758761107,1,At risk / lost - win-back campaign
+1441,129,4,7538.69901437674,1,At risk / lost - win-back campaign
+1442,1,8,28025.14709746949,2,Regulars - loyalty programme
+1443,219,4,7992.276513150383,1,At risk / lost - win-back campaign
+1444,22,2,19679.70737118235,2,Regulars - loyalty programme
+1445,34,1,2768.689289308236,3,New customers - onboarding offers
+1446,12,1,1415.274700412624,3,New customers - onboarding offers
+1447,24,2,4052.795965717183,3,New customers - onboarding offers
+1448,19,18,88777.22332017923,0,Champions - reward & upsell
+1449,12,5,13546.164213897015,2,Regulars - loyalty programme
+1450,17,4,12092.678384308449,2,Regulars - loyalty programme
+1451,18,11,31616.561605606974,2,Regulars - loyalty programme
+1452,1,10,25027.73897486647,2,Regulars - loyalty programme
+1453,248,5,14135.21049752224,1,At risk / lost - win-back campaign
+1454,18,15,83690.70210498913,0,Champions - reward & upsell
+1455,230,5,15214.217510686121,1,At risk / lost - win-back campaign
+1456,312,1,1682.5929654652914,1,At risk / lost - win-back campaign
+1457,322,2,4982.518147412292,1,At risk / lost - win-back campaign
+1458,9,20,85436.9985148622,0,Champions - reward & upsell
+1459,59,9,27114.84208283756,2,Regulars - loyalty programme
+1460,65,7,18899.090454428882,2,Regulars - loyalty programme
+1461,280,4,12688.948148539774,1,At risk / lost - win-back campaign
+1462,34,1,2971.953025533656,3,New customers - onboarding offers
+1463,237,5,9643.449362234245,1,At risk / lost - win-back campaign
+1464,35,11,24909.85288884161,2,Regulars - loyalty programme
+1465,9,2,6104.205411895144,3,New customers - onboarding offers
+1466,7,1,2009.830027502058,3,New customers - onboarding offers
+1467,18,17,88593.68622156882,0,Champions - reward & upsell
+1468,109,5,15291.06061134662,1,At risk / lost - win-back campaign
+1469,132,8,23107.88623024813,2,Regulars - loyalty programme
+1470,11,8,20440.864335777103,2,Regulars - loyalty programme
+1471,6,11,27982.776278538222,2,Regulars - loyalty programme
+1472,110,5,14308.00508023322,1,At risk / lost - win-back campaign
+1473,30,2,5581.249100908219,3,New customers - onboarding offers
+1474,30,6,21701.222628440013,2,Regulars - loyalty programme
+1475,57,4,11323.18138257101,2,Regulars - loyalty programme
+1476,9,2,6790.854990990525,3,New customers - onboarding offers
+1477,290,1,8228.268580762839,1,At risk / lost - win-back campaign
+1478,22,1,5108.918385580641,3,New customers - onboarding offers
+1479,31,1,2892.5501577914824,3,New customers - onboarding offers
+1480,54,10,27752.031029388498,2,Regulars - loyalty programme
+1481,47,6,22709.42201009833,2,Regulars - loyalty programme
+1482,10,1,1977.7797525439175,3,New customers - onboarding offers
+1483,34,1,1441.8002960376355,3,New customers - onboarding offers
+1484,224,3,7840.851140510567,1,At risk / lost - win-back campaign
+1485,25,9,23350.065901464204,2,Regulars - loyalty programme
+1486,40,10,29142.25186886986,2,Regulars - loyalty programme
+1487,249,1,1467.5173429558597,1,At risk / lost - win-back campaign
+1488,4,34,178282.0567802531,0,Champions - reward & upsell
+1489,5,22,98483.46098258391,0,Champions - reward & upsell
+1490,20,1,1071.9806030072966,3,New customers - onboarding offers
+1491,143,11,29944.468801938197,2,Regulars - loyalty programme
+1492,22,4,9256.272207927275,2,Regulars - loyalty programme
+1493,31,1,1906.6140439765359,3,New customers - onboarding offers
+1494,33,8,22894.043528234997,2,Regulars - loyalty programme
+1495,228,1,4328.426728701362,1,At risk / lost - win-back campaign
+1496,6,2,7132.633147841936,3,New customers - onboarding offers
+1497,228,3,7112.8375065091195,1,At risk / lost - win-back campaign
+1498,53,5,10858.096379950019,2,Regulars - loyalty programme
+1499,236,1,1469.8962120001208,1,At risk / lost - win-back campaign
+1500,10,10,322472.1945354261,0,Champions - reward & upsell
+1501,2,35,167023.65001193254,0,Champions - reward & upsell
+1502,25,2,4223.9534011841,3,New customers - onboarding offers
+1503,26,5,13111.482170587224,2,Regulars - loyalty programme
+1504,20,7,19950.506063436544,2,Regulars - loyalty programme
+1505,5,2,4318.5720119850575,3,New customers - onboarding offers
+1506,218,4,8612.5538525494,1,At risk / lost - win-back campaign
+1507,12,1,4230.104256820997,3,New customers - onboarding offers
+1508,1,36,160950.4754408347,0,Champions - reward & upsell
+1509,5,32,133903.1913923698,0,Champions - reward & upsell
+1510,337,2,5610.634987279982,1,At risk / lost - win-back campaign
+1511,70,5,18682.799906641252,2,Regulars - loyalty programme
+1512,233,2,7105.122720328963,1,At risk / lost - win-back campaign
+1513,255,4,10428.269496909534,1,At risk / lost - win-back campaign
+1514,2,2,4837.188468646169,3,New customers - onboarding offers
+1515,22,5,20154.07498871146,2,Regulars - loyalty programme
+1516,64,22,87381.90110346166,0,Champions - reward & upsell
+1517,65,5,131062.73796462546,2,Regulars - loyalty programme
+1518,6,10,330657.88790074,0,Champions - reward & upsell
+1519,226,2,8160.148516865504,1,At risk / lost - win-back campaign
+1520,16,7,16243.856755639092,2,Regulars - loyalty programme
+1521,17,9,29265.221731681497,2,Regulars - loyalty programme
+1522,33,18,82411.37746096046,0,Champions - reward & upsell
+1523,14,9,21167.40409412772,2,Regulars - loyalty programme
+1524,11,35,146504.90286293448,0,Champions - reward & upsell
+1525,14,9,242536.94052466017,0,Champions - reward & upsell
+1526,7,30,144232.41849480706,0,Champions - reward & upsell
+1527,30,1,1069.007420485216,3,New customers - onboarding offers
+1528,264,3,8551.66449023075,1,At risk / lost - win-back campaign
+1529,26,10,30886.628554058418,2,Regulars - loyalty programme
+1530,9,39,188788.51472034206,0,Champions - reward & upsell
+1531,26,1,3518.8399121030243,3,New customers - onboarding offers
+1532,223,4,12206.872791335283,1,At risk / lost - win-back campaign
+1533,238,2,7238.076219763738,1,At risk / lost - win-back campaign
+1534,9,11,285445.61472982325,0,Champions - reward & upsell
+1535,28,19,65573.74888065552,0,Champions - reward & upsell
+1536,15,2,13340.271122723869,3,New customers - onboarding offers
+1537,69,5,14582.36537204996,2,Regulars - loyalty programme
+1538,17,6,16428.104212687853,2,Regulars - loyalty programme
+1539,92,8,18210.097509465297,2,Regulars - loyalty programme
+1540,6,2,5451.251795081856,3,New customers - onboarding offers
+1541,15,12,459761.18322665186,0,Champions - reward & upsell
+1542,26,1,2193.252137541326,3,New customers - onboarding offers
+1543,18,35,137362.65934343202,0,Champions - reward & upsell
+1544,22,1,1526.4144412783764,3,New customers - onboarding offers
+1545,4,34,138212.91866057584,0,Champions - reward & upsell
+1546,11,2,4883.599815768116,3,New customers - onboarding offers
+1547,90,9,23890.876357184818,2,Regulars - loyalty programme
+1548,12,28,112433.83271881234,0,Champions - reward & upsell
+1549,17,1,1756.6513152691393,3,New customers - onboarding offers
+1550,13,8,30722.05895282173,2,Regulars - loyalty programme
+1551,18,5,9855.558653564738,2,Regulars - loyalty programme
+1552,9,10,23323.08742728185,2,Regulars - loyalty programme
+1553,5,8,28716.518608002134,2,Regulars - loyalty programme
+1554,24,2,3424.9950508429183,3,New customers - onboarding offers
+1555,230,3,6781.6189460640235,1,At risk / lost - win-back campaign
+1556,19,11,296600.9629601224,0,Champions - reward & upsell
+1557,248,3,6431.102585590478,1,At risk / lost - win-back campaign
+1558,29,10,30077.597436892986,2,Regulars - loyalty programme
+1559,27,2,6176.3512102696495,3,New customers - onboarding offers
+1560,278,1,2334.9175201391304,1,At risk / lost - win-back campaign
+1561,17,10,22128.701815345456,2,Regulars - loyalty programme
+1562,33,11,26791.462630535967,2,Regulars - loyalty programme
+1563,3,7,17307.854539410277,2,Regulars - loyalty programme
+1564,233,2,3975.478089611317,1,At risk / lost - win-back campaign
+1565,56,5,104889.5942106927,2,Regulars - loyalty programme
+1566,49,7,163658.95016842204,2,Regulars - loyalty programme
+1567,87,5,16669.47003057367,2,Regulars - loyalty programme
+1568,21,9,29887.55225934694,2,Regulars - loyalty programme
+1569,219,1,3990.6636418958087,1,At risk / lost - win-back campaign
+1570,80,4,13615.751037860206,1,At risk / lost - win-back campaign
+1571,105,5,178733.64750738972,2,Regulars - loyalty programme
+1572,21,2,4250.582457241409,3,New customers - onboarding offers
+1573,1,7,22169.81495969865,2,Regulars - loyalty programme
+1574,31,1,1104.748916236478,3,New customers - onboarding offers
+1575,33,1,3090.3973376524514,3,New customers - onboarding offers
+1576,18,30,143785.57231895183,0,Champions - reward & upsell
+1577,27,10,29870.275656504884,2,Regulars - loyalty programme
+1578,32,30,138933.77471287342,0,Champions - reward & upsell
+1579,4,2,5340.527957432426,3,New customers - onboarding offers
+1580,274,4,10295.556813550602,1,At risk / lost - win-back campaign
+1581,263,1,3110.7528295708435,1,At risk / lost - win-back campaign
+1582,40,14,340891.2979905097,0,Champions - reward & upsell
+1583,4,17,81911.18795633613,0,Champions - reward & upsell
+1584,15,9,17539.66482703849,2,Regulars - loyalty programme
+1585,4,2,5640.0028468150485,3,New customers - onboarding offers
+1586,14,23,103236.78077474427,0,Champions - reward & upsell
+1587,1,38,171789.33483985477,0,Champions - reward & upsell
+1588,19,10,28186.841141845485,2,Regulars - loyalty programme
+1589,278,3,8783.997519459492,1,At risk / lost - win-back campaign
+1590,223,3,8318.017473404558,1,At risk / lost - win-back campaign
+1591,120,11,35163.49006130648,2,Regulars - loyalty programme
+1592,9,7,31425.958595883498,2,Regulars - loyalty programme
+1593,48,11,40624.039407743716,2,Regulars - loyalty programme
+1594,7,8,21255.25111403659,2,Regulars - loyalty programme
+1595,222,4,15082.512932467922,1,At risk / lost - win-back campaign
+1596,9,15,66942.59583056599,0,Champions - reward & upsell
+1597,4,2,9867.376292889538,3,New customers - onboarding offers
+1598,21,1,6118.943468106232,3,New customers - onboarding offers
+1599,1,28,110077.70211996883,0,Champions - reward & upsell
+1600,11,1,1529.8397630056413,3,New customers - onboarding offers
+1601,323,5,9730.382786683365,1,At risk / lost - win-back campaign
+1602,31,10,27040.530829705785,2,Regulars - loyalty programme
+1603,223,4,13457.020000475899,1,At risk / lost - win-back campaign
+1604,8,2,4529.07150632849,3,New customers - onboarding offers
+1605,18,1,1690.3438939054593,3,New customers - onboarding offers
+1606,3,17,77467.3887956292,0,Champions - reward & upsell
+1607,10,8,29959.632485886654,2,Regulars - loyalty programme
+1608,279,1,4480.504794841344,1,At risk / lost - win-back campaign
+1609,55,11,28474.191393458867,2,Regulars - loyalty programme
+1610,5,38,191116.02739762617,0,Champions - reward & upsell
+1611,3,2,5557.003526710972,3,New customers - onboarding offers
+1612,24,10,28311.607345967295,2,Regulars - loyalty programme
+1613,21,7,13277.231235428431,2,Regulars - loyalty programme
+1614,2,17,65176.415817616136,0,Champions - reward & upsell
+1615,24,1,2611.3278981014073,3,New customers - onboarding offers
+1616,240,4,8967.644271002937,1,At risk / lost - win-back campaign
+1617,8,25,141230.99568841618,0,Champions - reward & upsell
+1618,119,4,9488.512491910125,1,At risk / lost - win-back campaign
+1619,31,8,24746.18648834275,2,Regulars - loyalty programme
+1620,280,4,10515.629265068144,1,At risk / lost - win-back campaign
+1621,37,8,25561.188858232304,2,Regulars - loyalty programme
+1622,27,7,19710.607761643656,2,Regulars - loyalty programme
+1623,276,2,4523.553351159275,1,At risk / lost - win-back campaign
+1624,41,11,21156.41781823665,2,Regulars - loyalty programme
+1625,19,1,1818.8067803530519,3,New customers - onboarding offers
+1626,21,20,102615.9269160843,0,Champions - reward & upsell
+1627,90,10,24050.475953694073,2,Regulars - loyalty programme
+1628,20,8,23464.155707166894,2,Regulars - loyalty programme
+1629,4,8,20232.74622769192,2,Regulars - loyalty programme
+1630,36,11,470532.71383700054,0,Champions - reward & upsell
+1631,12,4,8319.159759616885,3,New customers - onboarding offers
+1632,12,5,16940.94785762736,2,Regulars - loyalty programme
+1633,224,4,10655.740335587809,1,At risk / lost - win-back campaign
+1634,15,1,5038.838187586805,3,New customers - onboarding offers
+1635,11,1,1621.4118990969062,3,New customers - onboarding offers
+1636,24,1,3440.3772913380567,3,New customers - onboarding offers
+1637,70,5,17785.945144179423,2,Regulars - loyalty programme
+1638,237,3,7181.545202059355,1,At risk / lost - win-back campaign
+1639,30,2,1701.575361170462,3,New customers - onboarding offers
+1640,254,3,12270.190011962655,1,At risk / lost - win-back campaign
+1641,39,6,119012.54180890316,2,Regulars - loyalty programme
+1642,84,5,19699.551764074993,2,Regulars - loyalty programme
+1643,70,9,26921.32572721009,2,Regulars - loyalty programme
+1644,29,2,6606.3295476130725,3,New customers - onboarding offers
+1645,63,12,345399.5396342816,0,Champions - reward & upsell
+1646,37,9,31522.046385586647,2,Regulars - loyalty programme
+1647,313,4,17301.606191284947,1,At risk / lost - win-back campaign
+1648,12,6,16379.489970274277,2,Regulars - loyalty programme
+1649,48,9,26220.912985472532,2,Regulars - loyalty programme
+1650,10,2,3635.217588873991,3,New customers - onboarding offers
+1651,175,5,12806.947898371891,1,At risk / lost - win-back campaign
+1652,8,10,25040.138407848404,2,Regulars - loyalty programme
+1653,20,9,288291.455777012,0,Champions - reward & upsell
+1654,21,2,6514.003377117037,3,New customers - onboarding offers
+1655,188,5,13526.229391416791,1,At risk / lost - win-back campaign
+1656,92,4,10794.49085667884,1,At risk / lost - win-back campaign
+1657,27,2,3570.8303178366577,3,New customers - onboarding offers
+1658,227,1,1730.0757011010564,1,At risk / lost - win-back campaign
+1659,33,15,64192.37269459442,0,Champions - reward & upsell
+1660,95,7,12694.995257177818,2,Regulars - loyalty programme
+1661,325,2,6542.020767309369,1,At risk / lost - win-back campaign
+1662,33,7,18811.424817356754,2,Regulars - loyalty programme
+1663,240,4,10199.991525002544,1,At risk / lost - win-back campaign
+1664,6,2,5465.440687370465,3,New customers - onboarding offers
+1665,276,2,5946.669995673581,1,At risk / lost - win-back campaign
+1666,148,4,16304.574232872063,1,At risk / lost - win-back campaign
+1667,333,1,4825.633660473732,1,At risk / lost - win-back campaign
+1668,7,7,17096.236540657337,2,Regulars - loyalty programme
+1669,16,6,10560.544306512715,2,Regulars - loyalty programme
+1670,268,5,10633.32725459775,1,At risk / lost - win-back campaign
+1671,243,5,10587.850545140727,1,At risk / lost - win-back campaign
+1672,254,3,8521.534804829844,1,At risk / lost - win-back campaign
+1673,8,1,2003.1931551925181,3,New customers - onboarding offers
+1674,33,1,5529.580275570431,3,New customers - onboarding offers
+1675,3,28,130001.65368924648,0,Champions - reward & upsell
+1676,187,4,10653.749860360327,1,At risk / lost - win-back campaign
+1677,12,2,3325.691340857151,3,New customers - onboarding offers
+1678,26,11,29306.199729079395,2,Regulars - loyalty programme
+1679,110,6,18925.687653334106,2,Regulars - loyalty programme
+1680,126,11,38818.963202849445,2,Regulars - loyalty programme
+1681,293,2,5924.088719972075,1,At risk / lost - win-back campaign
+1682,24,10,28566.180510898324,2,Regulars - loyalty programme
+1683,10,5,16167.199050454034,2,Regulars - loyalty programme
+1684,49,10,30227.697068230114,2,Regulars - loyalty programme
+1685,12,2,4637.210924862398,3,New customers - onboarding offers
+1686,39,10,25830.415829853115,2,Regulars - loyalty programme
+1687,225,5,14078.693658081807,1,At risk / lost - win-back campaign
+1688,8,8,22450.78859104324,2,Regulars - loyalty programme
+1689,231,4,7814.762500592226,1,At risk / lost - win-back campaign
+1690,275,2,2635.303127596681,1,At risk / lost - win-back campaign
+1691,21,2,3611.1299070881887,3,New customers - onboarding offers
+1692,236,4,9693.623737618376,1,At risk / lost - win-back campaign
+1693,7,8,25385.02733764562,2,Regulars - loyalty programme
+1694,36,8,16703.588103127622,2,Regulars - loyalty programme
+1695,33,1,2731.916540041012,3,New customers - onboarding offers
+1696,68,12,318435.8486711405,0,Champions - reward & upsell
+1697,75,6,13965.215443189783,2,Regulars - loyalty programme
+1698,13,27,148059.31631382226,0,Champions - reward & upsell
+1699,231,4,13122.274387630818,1,At risk / lost - win-back campaign
+1700,15,9,19306.540056510425,2,Regulars - loyalty programme
+1701,229,4,22069.18407262479,1,At risk / lost - win-back campaign
+1702,6,36,171881.62523291033,0,Champions - reward & upsell
+1703,1,28,121186.91940382094,0,Champions - reward & upsell
+1704,19,2,5006.92230289641,3,New customers - onboarding offers
+1705,18,1,1359.0486839424977,3,New customers - onboarding offers
+1706,2,8,16508.446141247652,2,Regulars - loyalty programme
+1707,26,1,2038.9169360372193,3,New customers - onboarding offers
+1708,109,6,14780.35979445966,1,At risk / lost - win-back campaign
+1709,280,1,2083.7721279912334,1,At risk / lost - win-back campaign
+1710,241,4,15548.88805422266,1,At risk / lost - win-back campaign
+1711,14,1,4834.148941492295,3,New customers - onboarding offers
+1712,254,5,9683.747923034922,1,At risk / lost - win-back campaign
+1713,1,30,126111.10922272698,0,Champions - reward & upsell
+1714,223,5,15418.810895623728,1,At risk / lost - win-back campaign
+1715,64,5,153550.1104951732,2,Regulars - loyalty programme
+1716,338,1,1474.3911358495839,1,At risk / lost - win-back campaign
+1717,79,7,17478.762012208266,2,Regulars - loyalty programme
+1718,2,38,157745.82894863916,0,Champions - reward & upsell
+1719,12,14,388313.480665904,0,Champions - reward & upsell
+1720,80,4,6525.921404217159,1,At risk / lost - win-back campaign
+1721,262,1,3381.8050693695964,1,At risk / lost - win-back campaign
+1722,249,3,6931.789478993274,1,At risk / lost - win-back campaign
+1723,13,6,9784.073497348347,2,Regulars - loyalty programme
+1724,41,5,9101.722000680737,2,Regulars - loyalty programme
+1725,2,35,162186.86264954152,0,Champions - reward & upsell
+1726,33,5,14164.78175062021,2,Regulars - loyalty programme
+1727,9,7,23516.78269853785,2,Regulars - loyalty programme
+1728,347,1,2067.0048163903975,1,At risk / lost - win-back campaign
+1729,1,6,19225.870204675273,2,Regulars - loyalty programme
+1730,16,1,888.0180373491734,3,New customers - onboarding offers
+1731,73,6,15332.89885738677,2,Regulars - loyalty programme
+1732,308,4,12915.866560164182,1,At risk / lost - win-back campaign
+1733,10,37,174567.5240792305,0,Champions - reward & upsell
+1734,91,8,21596.64792591796,2,Regulars - loyalty programme
+1735,33,1,1782.8519547638803,3,New customers - onboarding offers
+1736,8,8,22621.851063928236,2,Regulars - loyalty programme
+1737,21,32,139364.32370007772,0,Champions - reward & upsell
+1738,19,5,12180.631539258597,2,Regulars - loyalty programme
+1739,11,30,144163.20676988323,0,Champions - reward & upsell
+1740,19,1,2298.1620098488465,3,New customers - onboarding offers
+1741,19,1,1957.7070007933266,3,New customers - onboarding offers
+1742,1,5,120651.5996773636,0,Champions - reward & upsell
+1743,15,32,148152.24667203048,0,Champions - reward & upsell
+1744,52,9,27068.445235106057,2,Regulars - loyalty programme
+1745,221,2,5223.786664120453,1,At risk / lost - win-back campaign
+1746,8,7,19015.550063680763,2,Regulars - loyalty programme
+1747,13,27,131120.32879592385,0,Champions - reward & upsell
+1748,112,11,25297.46242458053,2,Regulars - loyalty programme
+1749,33,11,34213.65384724458,2,Regulars - loyalty programme
+1750,219,4,16960.55588347835,1,At risk / lost - win-back campaign
+1751,22,11,27673.784085769803,2,Regulars - loyalty programme
+1752,244,3,6806.761278048102,1,At risk / lost - win-back campaign
+1753,311,5,15033.767412028978,1,At risk / lost - win-back campaign
+1754,101,4,13028.873145858966,1,At risk / lost - win-back campaign
+1755,40,7,25606.230087538104,2,Regulars - loyalty programme
+1756,49,5,10615.916976891318,2,Regulars - loyalty programme
+1757,257,3,4925.736824863012,1,At risk / lost - win-back campaign
+1758,11,1,3613.3085270382935,3,New customers - onboarding offers
+1759,33,1,3933.7584122341104,3,New customers - onboarding offers
+1760,25,1,3287.184502761526,3,New customers - onboarding offers
+1761,29,9,17632.59916823193,2,Regulars - loyalty programme
+1762,34,1,4204.436551382856,3,New customers - onboarding offers
+1763,5,14,372106.77386697376,0,Champions - reward & upsell
+1764,14,8,205732.53854573134,0,Champions - reward & upsell
+1765,1,2,5391.896080229199,3,New customers - onboarding offers
+1766,4,23,102364.44560869392,0,Champions - reward & upsell
+1767,5,2,4648.906019990492,3,New customers - onboarding offers
+1768,9,2,3464.2118572443505,3,New customers - onboarding offers
+1769,20,12,289909.50084948307,0,Champions - reward & upsell
+1770,26,1,2517.170772118374,3,New customers - onboarding offers
+1771,41,8,21664.604757378613,2,Regulars - loyalty programme
+1772,9,8,23445.470006807056,2,Regulars - loyalty programme
+1773,18,8,21480.373323431853,2,Regulars - loyalty programme
+1774,8,2,5926.032482264548,3,New customers - onboarding offers
+1775,15,2,4986.197281871576,3,New customers - onboarding offers
+1776,29,20,90738.6433932752,0,Champions - reward & upsell
+1777,256,1,1826.9717662287305,1,At risk / lost - win-back campaign
+1778,41,11,28960.344980614096,2,Regulars - loyalty programme
+1779,3,8,17512.865619691845,2,Regulars - loyalty programme
+1780,123,4,10904.623856228958,1,At risk / lost - win-back campaign
+1781,14,20,120891.27281926895,0,Champions - reward & upsell
+1782,23,5,22929.50982041766,2,Regulars - loyalty programme
+1783,224,5,20065.120203766397,1,At risk / lost - win-back campaign
+1784,16,24,115829.40035676424,0,Champions - reward & upsell
+1785,9,37,169644.79918280823,0,Champions - reward & upsell
+1786,22,27,118933.78136098283,0,Champions - reward & upsell
+1787,15,1,2902.4723063735432,3,New customers - onboarding offers
+1788,233,3,7875.476249472724,1,At risk / lost - win-back campaign
+1789,13,25,114950.09834250994,0,Champions - reward & upsell
+1790,9,35,151513.45518530163,0,Champions - reward & upsell
+1791,29,2,5313.471257406361,3,New customers - onboarding offers
+1792,34,7,18417.611703749568,2,Regulars - loyalty programme
+1793,278,2,4181.095114235477,1,At risk / lost - win-back campaign
+1794,314,3,9001.168560754257,1,At risk / lost - win-back campaign
+1795,22,7,22646.42716589232,2,Regulars - loyalty programme
+1796,10,6,19395.06902362404,2,Regulars - loyalty programme
+1797,75,9,22853.449656337263,2,Regulars - loyalty programme
+1798,17,4,8651.472262068302,2,Regulars - loyalty programme
+1799,9,1,2562.105714007,3,New customers - onboarding offers
+1800,293,5,12374.302174833869,1,At risk / lost - win-back campaign
+1801,3,9,20581.240515312365,2,Regulars - loyalty programme
+1802,20,10,26355.12448939214,2,Regulars - loyalty programme
+1803,18,1,1995.7511019129481,3,New customers - onboarding offers
+1804,243,5,12887.805913472726,1,At risk / lost - win-back campaign
+1805,5,10,33203.65785182542,2,Regulars - loyalty programme
+1806,273,1,2050.522060780375,1,At risk / lost - win-back campaign
+1807,18,1,2269.17349987786,3,New customers - onboarding offers
+1808,217,4,14416.846701304603,1,At risk / lost - win-back campaign
+1809,6,9,24223.826944909575,2,Regulars - loyalty programme
+1810,33,1,1236.346636998902,3,New customers - onboarding offers
+1811,221,2,6324.362356434618,1,At risk / lost - win-back campaign
+1812,1,1,3458.8971481165645,3,New customers - onboarding offers
+1813,10,11,28346.60610481917,2,Regulars - loyalty programme
+1814,9,9,21157.815890747162,2,Regulars - loyalty programme
+1815,224,2,4196.3112275542135,1,At risk / lost - win-back campaign
+1816,251,5,16850.61301119934,1,At risk / lost - win-back campaign
+1817,260,2,4673.062569895851,1,At risk / lost - win-back campaign
+1818,61,9,27527.36001745242,2,Regulars - loyalty programme
+1819,11,2,6951.412769027356,3,New customers - onboarding offers
+1820,220,3,8272.682036685203,1,At risk / lost - win-back campaign
+1821,364,1,4273.468142633524,1,At risk / lost - win-back campaign
+1822,1,1,2854.056142079502,3,New customers - onboarding offers
+1823,225,2,4752.249797626622,1,At risk / lost - win-back campaign
+1824,30,1,3746.7275759793492,3,New customers - onboarding offers
+1825,34,7,32467.414416206433,2,Regulars - loyalty programme
+1826,29,1,2705.6337653865585,3,New customers - onboarding offers
+1827,31,1,2811.192203840002,3,New customers - onboarding offers
+1828,219,5,16303.229691292847,1,At risk / lost - win-back campaign
+1829,225,3,6839.666421722364,1,At risk / lost - win-back campaign
+1830,44,8,20678.095949170693,2,Regulars - loyalty programme
+1831,9,24,118071.08116950699,0,Champions - reward & upsell
+1832,224,2,8865.001492164214,1,At risk / lost - win-back campaign
+1833,9,18,82767.55531915656,0,Champions - reward & upsell
+1834,44,7,15007.257297163917,2,Regulars - loyalty programme
+1835,285,1,5760.7045116070285,1,At risk / lost - win-back campaign
+1836,271,2,6587.632770596765,1,At risk / lost - win-back campaign
+1837,65,4,14357.571787566232,2,Regulars - loyalty programme
+1838,97,5,145125.30186197843,2,Regulars - loyalty programme
+1839,88,7,22857.35924930533,2,Regulars - loyalty programme
+1840,1,8,25304.094802795342,2,Regulars - loyalty programme
+1841,82,4,15268.402996277946,1,At risk / lost - win-back campaign
+1842,238,5,10533.907109373304,1,At risk / lost - win-back campaign
+1843,15,1,6168.6299229499355,3,New customers - onboarding offers
+1844,3,1,5747.322740611615,3,New customers - onboarding offers
+1845,32,1,2756.7619110354954,3,New customers - onboarding offers
+1846,304,2,5458.818012182441,1,At risk / lost - win-back campaign
+1847,12,17,83452.05471199931,0,Champions - reward & upsell
+1848,16,34,181075.13081100327,0,Champions - reward & upsell
+1849,227,5,17685.338392143138,1,At risk / lost - win-back campaign
+1850,29,9,35907.541897405565,2,Regulars - loyalty programme
+1851,13,37,134354.00788364207,0,Champions - reward & upsell
+1852,7,33,178650.47542462157,0,Champions - reward & upsell
+1853,11,2,10810.088138129722,3,New customers - onboarding offers
+1854,254,3,18618.021580121534,1,At risk / lost - win-back campaign
+1855,7,7,17167.93800235706,2,Regulars - loyalty programme
+1856,1,7,22462.772732264417,2,Regulars - loyalty programme
+1857,242,5,11786.847300698033,1,At risk / lost - win-back campaign
+1858,230,5,14811.724219294592,1,At risk / lost - win-back campaign
+1859,278,3,14872.619234971775,1,At risk / lost - win-back campaign
+1860,1,8,14579.16499487789,2,Regulars - loyalty programme
+1861,84,4,15631.876657604189,1,At risk / lost - win-back campaign
+1862,49,6,17701.357862282304,2,Regulars - loyalty programme
+1863,22,29,142295.42723391452,0,Champions - reward & upsell
+1864,22,8,16152.584128810535,2,Regulars - loyalty programme
+1865,27,11,35187.720605098984,2,Regulars - loyalty programme
+1866,287,2,7543.538325480336,1,At risk / lost - win-back campaign
+1867,16,15,66361.90506063533,0,Champions - reward & upsell
+1868,313,2,3341.6671420069206,1,At risk / lost - win-back campaign
+1869,279,4,5303.155606187895,1,At risk / lost - win-back campaign
+1870,225,4,8489.529163738753,1,At risk / lost - win-back campaign
+1871,298,5,10947.852367294698,1,At risk / lost - win-back campaign
+1872,105,4,9619.231456644835,1,At risk / lost - win-back campaign
+1873,26,2,2754.6538163087944,3,New customers - onboarding offers
+1874,1,2,9880.360480707839,3,New customers - onboarding offers
+1875,10,35,123140.71880543669,0,Champions - reward & upsell
+1876,8,8,18109.5786515202,2,Regulars - loyalty programme
+1877,9,28,132047.20253435665,0,Champions - reward & upsell
+1878,2,30,126204.93743439898,0,Champions - reward & upsell
+1879,10,8,20366.87868876942,2,Regulars - loyalty programme
+1880,40,10,22401.181829274887,2,Regulars - loyalty programme
+1881,272,1,5617.627150636085,1,At risk / lost - win-back campaign
+1882,281,1,2539.920233042288,1,At risk / lost - win-back campaign
+1883,74,10,25098.070789549893,2,Regulars - loyalty programme
+1884,7,1,1463.255141863729,3,New customers - onboarding offers
+1885,37,7,22128.426487625773,2,Regulars - loyalty programme
+1886,314,1,2423.794018419036,1,At risk / lost - win-back campaign
+1887,8,2,5880.25064289751,3,New customers - onboarding offers
+1888,1,34,139389.49665444982,0,Champions - reward & upsell
+1889,262,2,5988.334126848356,1,At risk / lost - win-back campaign
+1890,32,9,38600.798926328614,2,Regulars - loyalty programme
+1891,27,2,5618.802750944866,3,New customers - onboarding offers
+1892,231,5,17937.552989039206,1,At risk / lost - win-back campaign
+1893,290,1,7841.4160681947105,1,At risk / lost - win-back campaign
+1894,55,11,39407.170693743734,2,Regulars - loyalty programme
+1895,4,38,141718.0557032792,0,Champions - reward & upsell
+1896,58,22,85915.13887433255,0,Champions - reward & upsell
+1897,184,4,17259.402645695427,1,At risk / lost - win-back campaign
+1898,226,3,7211.310021815064,1,At risk / lost - win-back campaign
+1899,8,6,17527.179657863755,2,Regulars - loyalty programme
+1900,38,34,161470.40147451594,0,Champions - reward & upsell
+1901,22,5,15660.179775509896,2,Regulars - loyalty programme
+1902,11,2,8806.57249646488,3,New customers - onboarding offers
+1903,10,4,8967.7913786175,3,New customers - onboarding offers
+1904,28,1,5286.223428690408,3,New customers - onboarding offers
+1905,13,8,21949.687317284694,2,Regulars - loyalty programme
+1906,29,2,12390.367772352089,3,New customers - onboarding offers
+1907,8,11,29855.2258391795,2,Regulars - loyalty programme
+1908,9,22,97948.18658801966,0,Champions - reward & upsell
+1909,228,5,7221.594728275248,1,At risk / lost - win-back campaign
+1910,23,2,4704.325661428184,3,New customers - onboarding offers
+1911,270,4,9275.26225954893,1,At risk / lost - win-back campaign
+1912,11,2,5919.191699795997,3,New customers - onboarding offers
+1913,258,2,5562.285212769588,1,At risk / lost - win-back campaign
+1914,255,4,9304.563626289306,1,At risk / lost - win-back campaign
+1915,8,1,4796.420668078342,3,New customers - onboarding offers
+1916,9,11,32403.109897460723,2,Regulars - loyalty programme
+1917,33,8,16665.576937230406,2,Regulars - loyalty programme
+1918,10,1,1621.467828274433,3,New customers - onboarding offers
+1919,9,2,6771.881588515227,3,New customers - onboarding offers
+1920,17,7,24027.05792561114,2,Regulars - loyalty programme
+1921,99,9,19183.09354158194,2,Regulars - loyalty programme
+1922,5,22,110591.38689435084,0,Champions - reward & upsell
+1923,22,7,18421.257368809234,2,Regulars - loyalty programme
+1924,21,1,2390.8549235120036,3,New customers - onboarding offers
+1925,13,10,24067.723913289145,2,Regulars - loyalty programme
+1926,264,3,6167.235116859259,1,At risk / lost - win-back campaign
+1927,7,6,16825.403733127336,2,Regulars - loyalty programme
+1928,271,4,10453.68336017895,1,At risk / lost - win-back campaign
+1929,5,37,171005.56916485858,0,Champions - reward & upsell
+1930,81,6,15787.140881480102,2,Regulars - loyalty programme
+1931,11,2,4218.579583883272,3,New customers - onboarding offers
+1932,158,6,17798.47818301715,1,At risk / lost - win-back campaign
+1933,27,1,2147.138018487958,3,New customers - onboarding offers
+1934,11,11,280705.6188710499,0,Champions - reward & upsell
+1935,258,4,10910.798736659031,1,At risk / lost - win-back campaign
+1936,21,13,269695.16633179557,0,Champions - reward & upsell
+1937,233,4,9096.139418967372,1,At risk / lost - win-back campaign
+1938,322,2,3886.6013635869685,1,At risk / lost - win-back campaign
+1939,17,9,29130.490305003375,2,Regulars - loyalty programme
+1940,280,1,1287.9465339715302,1,At risk / lost - win-back campaign
+1941,342,2,6191.3922108948955,1,At risk / lost - win-back campaign
+1942,35,1,1041.0208424470022,3,New customers - onboarding offers
+1943,221,2,5782.669608172896,1,At risk / lost - win-back campaign
+1944,37,11,32692.97350180975,2,Regulars - loyalty programme
+1945,49,7,22525.865624628914,2,Regulars - loyalty programme
+1946,10,7,15356.470020858149,2,Regulars - loyalty programme
+1947,6,2,6434.970577028852,3,New customers - onboarding offers
+1948,55,10,35295.195048259164,2,Regulars - loyalty programme
+1949,9,20,88618.37183749894,0,Champions - reward & upsell
+1950,42,11,29832.804718458287,2,Regulars - loyalty programme
+1951,106,7,23457.358912749587,2,Regulars - loyalty programme
+1952,226,3,7010.304407790991,1,At risk / lost - win-back campaign
+1953,273,2,8384.006967065325,1,At risk / lost - win-back campaign
+1954,315,3,8415.537363417845,1,At risk / lost - win-back campaign
+1955,5,4,9819.297217982008,3,New customers - onboarding offers
+1956,55,5,12709.871709378769,2,Regulars - loyalty programme
+1957,228,3,9363.713328817934,1,At risk / lost - win-back campaign
+1958,254,3,6468.607930329639,1,At risk / lost - win-back campaign
+1959,3,2,6069.2999413398675,3,New customers - onboarding offers
+1960,8,2,3151.4268553841703,3,New customers - onboarding offers
+1961,77,11,31831.19996810889,2,Regulars - loyalty programme
+1962,17,1,4760.263450531986,3,New customers - onboarding offers
+1963,89,5,13939.811739561796,1,At risk / lost - win-back campaign
+1964,1,9,26816.80953428381,2,Regulars - loyalty programme
+1965,28,1,4169.831980954426,3,New customers - onboarding offers
+1966,27,2,6749.919524430154,3,New customers - onboarding offers
+1967,32,9,25716.37080648333,2,Regulars - loyalty programme
+1968,29,2,4208.223778065902,3,New customers - onboarding offers
+1969,15,1,4732.638722894556,3,New customers - onboarding offers
+1970,7,7,19070.117406131107,2,Regulars - loyalty programme
+1971,23,11,37470.26943699685,2,Regulars - loyalty programme
+1972,4,2,6905.516291303276,3,New customers - onboarding offers
+1973,12,2,5753.990194304579,3,New customers - onboarding offers
+1974,3,10,28598.941398471256,2,Regulars - loyalty programme
+1975,220,2,7682.494700080776,1,At risk / lost - win-back campaign
+1976,247,3,7454.140996154212,1,At risk / lost - win-back campaign
+1977,20,2,6814.75031553927,3,New customers - onboarding offers
+1978,22,9,16594.79176032303,2,Regulars - loyalty programme
+1979,6,1,5339.509346578915,3,New customers - onboarding offers
+1980,294,1,5423.971541073354,1,At risk / lost - win-back campaign
+1981,12,37,217443.70956813818,0,Champions - reward & upsell
+1982,325,1,1872.8371029769116,1,At risk / lost - win-back campaign
+1983,30,1,1425.5471790396264,3,New customers - onboarding offers
+1984,260,2,6426.5129260548665,1,At risk / lost - win-back campaign
+1985,7,6,23294.86638895898,2,Regulars - loyalty programme
+1986,3,29,122502.12617683168,0,Champions - reward & upsell
+1987,22,1,1321.3080274682923,3,New customers - onboarding offers
+1988,10,5,10136.075750603526,2,Regulars - loyalty programme
+1989,12,11,33561.377442468554,2,Regulars - loyalty programme
+1990,22,8,15629.64969811881,2,Regulars - loyalty programme
+1991,260,1,1726.5175441342524,1,At risk / lost - win-back campaign
+1992,22,2,8495.78079083397,3,New customers - onboarding offers
+1993,283,1,1624.1828758925426,1,At risk / lost - win-back campaign
+1994,7,11,33171.5412133646,2,Regulars - loyalty programme
+1995,5,15,77597.08688974341,0,Champions - reward & upsell
+1996,18,1,3091.9986943506665,3,New customers - onboarding offers
+1997,2,1,2590.676508472972,3,New customers - onboarding offers
+1998,2,13,383172.24558110035,0,Champions - reward & upsell
+1999,32,1,662.6631279815324,3,New customers - onboarding offers
+2000,72,8,20123.13813872699,2,Regulars - loyalty programme
+2001,217,5,10426.023122711538,1,At risk / lost - win-back campaign
+2002,1,1,3662.2081426424597,3,New customers - onboarding offers
+2003,324,1,1806.419542702845,1,At risk / lost - win-back campaign
+2004,36,10,264797.53300407843,0,Champions - reward & upsell
+2005,287,3,9671.345531914649,1,At risk / lost - win-back campaign
+2006,75,7,20363.73784144435,2,Regulars - loyalty programme
+2007,174,9,267907.74876561906,0,Champions - reward & upsell
+2008,1,5,12636.079630008358,2,Regulars - loyalty programme
+2009,67,4,11074.696657956792,1,At risk / lost - win-back campaign
+2010,22,1,3125.240047890884,3,New customers - onboarding offers
+2011,6,29,128275.78507692424,0,Champions - reward & upsell
+2012,8,1,3927.104300352946,3,New customers - onboarding offers
+2013,28,1,4260.3240414818665,3,New customers - onboarding offers
+2014,23,1,1059.8059154950943,3,New customers - onboarding offers
+2015,27,28,128671.20783435945,0,Champions - reward & upsell
+2016,6,33,126898.14261463378,0,Champions - reward & upsell
+2017,11,6,16292.469459711629,2,Regulars - loyalty programme
+2018,18,4,11954.758880662617,2,Regulars - loyalty programme
+2019,17,10,281315.7726178844,0,Champions - reward & upsell
+2020,107,4,12291.01701161598,1,At risk / lost - win-back campaign
+2021,219,1,3045.506521692589,1,At risk / lost - win-back campaign
+2022,274,4,8812.827170972492,1,At risk / lost - win-back campaign
+2023,61,6,13252.118515380924,2,Regulars - loyalty programme
+2024,227,2,8110.495120422541,1,At risk / lost - win-back campaign
+2025,16,2,4383.506302364644,3,New customers - onboarding offers
+2026,61,10,26012.70862076873,2,Regulars - loyalty programme
+2027,292,2,6905.730758446679,1,At risk / lost - win-back campaign
+2028,36,14,364342.10075693444,0,Champions - reward & upsell
+2029,52,7,18190.05790811415,2,Regulars - loyalty programme
+2030,40,9,30766.17992662998,2,Regulars - loyalty programme
+2031,248,2,4976.346125397068,1,At risk / lost - win-back campaign
+2032,1,1,3091.1008921696966,3,New customers - onboarding offers
+2033,30,1,5122.529850375982,3,New customers - onboarding offers
+2034,56,4,9328.623929085496,1,At risk / lost - win-back campaign
+2035,26,11,279937.60560486076,0,Champions - reward & upsell
+2036,280,1,1826.446172460152,1,At risk / lost - win-back campaign
+2037,351,1,2583.3125276044047,1,At risk / lost - win-back campaign
+2038,196,8,27807.355875733763,1,At risk / lost - win-back campaign
+2039,15,18,82069.15903256465,0,Champions - reward & upsell
+2040,1,30,119734.10644851666,0,Champions - reward & upsell
+2041,256,5,15752.838216316159,1,At risk / lost - win-back campaign
+2042,40,5,234613.90357733204,2,Regulars - loyalty programme
+2043,29,2,5099.630045050391,3,New customers - onboarding offers
+2044,239,3,7757.277645198972,1,At risk / lost - win-back campaign
+2045,36,10,34336.137792815796,2,Regulars - loyalty programme
+2046,8,2,5080.30239184741,3,New customers - onboarding offers
+2047,227,3,8320.402554839675,1,At risk / lost - win-back campaign
+2048,21,9,21259.9418887439,2,Regulars - loyalty programme
+2049,36,29,132670.57115663486,0,Champions - reward & upsell
+2050,104,6,19828.21747463778,2,Regulars - loyalty programme
+2051,16,19,78460.3379789594,0,Champions - reward & upsell
+2052,2,2,4083.9751293897407,3,New customers - onboarding offers
+2053,29,4,11611.126046965765,2,Regulars - loyalty programme
+2054,316,3,6247.018072566056,1,At risk / lost - win-back campaign
+2055,15,2,5322.790547908345,3,New customers - onboarding offers
+2056,224,2,5692.123681786197,1,At risk / lost - win-back campaign
+2057,16,1,4987.002509765824,3,New customers - onboarding offers
+2058,13,11,30169.570582494704,2,Regulars - loyalty programme
+2059,11,26,122507.31912144052,0,Champions - reward & upsell
+2060,255,5,11547.973026233547,1,At risk / lost - win-back campaign
+2061,296,3,6726.380609208419,1,At risk / lost - win-back campaign
+2062,31,1,986.1626660152023,3,New customers - onboarding offers
+2063,54,9,31417.96162379889,2,Regulars - loyalty programme
+2064,29,11,27279.494535397615,2,Regulars - loyalty programme
+2065,21,2,7410.8168719871555,3,New customers - onboarding offers
+2066,74,10,29761.365297177563,2,Regulars - loyalty programme
+2067,46,9,29401.086191214104,2,Regulars - loyalty programme
+2068,33,8,20007.223002422266,2,Regulars - loyalty programme
+2069,13,24,124392.24965340052,0,Champions - reward & upsell
+2070,14,2,8358.498597361606,3,New customers - onboarding offers
+2071,29,36,165494.8926151682,0,Champions - reward & upsell
+2072,274,2,10011.490581196897,1,At risk / lost - win-back campaign
+2073,14,11,26815.42100556126,2,Regulars - loyalty programme
+2074,2,29,126221.23928644999,0,Champions - reward & upsell
+2075,151,4,8010.455976899508,1,At risk / lost - win-back campaign
+2076,22,5,13112.241851585773,2,Regulars - loyalty programme
+2077,3,9,23530.83312626144,2,Regulars - loyalty programme
+2078,6,18,89024.9075685021,0,Champions - reward & upsell
+2079,1,37,162986.81489151213,0,Champions - reward & upsell
+2080,243,3,13563.376547970363,1,At risk / lost - win-back campaign
+2081,14,2,6268.008473812266,3,New customers - onboarding offers
+2082,227,2,5740.523772605636,1,At risk / lost - win-back campaign
+2083,11,1,3934.0873376266663,3,New customers - onboarding offers
+2084,4,7,11302.193047232273,2,Regulars - loyalty programme
+2085,2,1,2381.8185722756284,3,New customers - onboarding offers
+2086,3,1,1897.7578551207735,3,New customers - onboarding offers
+2087,94,5,12406.375516981887,1,At risk / lost - win-back campaign
+2088,5,11,301443.4356580861,0,Champions - reward & upsell
+2089,16,5,12558.06927879779,2,Regulars - loyalty programme
+2090,41,9,25222.727110099597,2,Regulars - loyalty programme
+2091,3,1,1518.2338164026617,3,New customers - onboarding offers
+2092,174,4,14565.376430321588,1,At risk / lost - win-back campaign
+2093,255,2,8533.983686264804,1,At risk / lost - win-back campaign
+2094,13,8,17713.43999594316,2,Regulars - loyalty programme
+2095,33,1,2008.2413030200078,3,New customers - onboarding offers
+2096,4,21,117659.0631562907,0,Champions - reward & upsell
+2097,10,27,100831.25502309849,0,Champions - reward & upsell
+2098,6,28,130642.72824347195,0,Champions - reward & upsell
+2099,287,1,4506.4605641071275,1,At risk / lost - win-back campaign
+2100,12,1,2925.6579221349807,3,New customers - onboarding offers
+2101,31,1,2444.088472513235,3,New customers - onboarding offers
+2102,5,9,22383.06739630139,2,Regulars - loyalty programme
+2103,8,5,10504.600023569625,2,Regulars - loyalty programme
+2104,43,14,293166.53034410794,0,Champions - reward & upsell
+2105,37,9,22714.130280520105,2,Regulars - loyalty programme
+2106,239,4,12344.790642944383,1,At risk / lost - win-back campaign
+2107,12,2,9579.971268040315,3,New customers - onboarding offers
+2108,263,4,13218.062141035023,1,At risk / lost - win-back campaign
+2109,6,19,86628.61152084525,0,Champions - reward & upsell
+2110,24,8,19421.566308668895,2,Regulars - loyalty programme
+2111,259,2,6705.096875461475,1,At risk / lost - win-back campaign
+2112,80,8,20594.56248354196,2,Regulars - loyalty programme
+2113,11,11,399919.142375448,0,Champions - reward & upsell
+2114,19,2,5768.2435480199165,3,New customers - onboarding offers
+2115,12,9,21849.65848473835,2,Regulars - loyalty programme
+2116,82,7,212777.66282137332,2,Regulars - loyalty programme
+2117,17,2,5244.997055543227,3,New customers - onboarding offers
+2118,247,5,14394.388321526036,1,At risk / lost - win-back campaign
+2119,35,9,251441.9398597804,0,Champions - reward & upsell
+2120,51,9,26651.687604926057,2,Regulars - loyalty programme
+2121,50,5,110615.0679549097,2,Regulars - loyalty programme
+2122,13,31,170220.2073728396,0,Champions - reward & upsell
+2123,17,10,31827.681339805094,2,Regulars - loyalty programme
+2124,219,4,9429.671870847624,1,At risk / lost - win-back campaign
+2125,260,4,9746.942570520237,1,At risk / lost - win-back campaign
+2126,124,9,23233.472606347288,2,Regulars - loyalty programme
+2127,44,10,25972.170231936652,2,Regulars - loyalty programme
+2128,29,2,2440.751738309388,3,New customers - onboarding offers
+2129,6,2,5381.6994738440935,3,New customers - onboarding offers
+2130,50,9,20986.62685021108,2,Regulars - loyalty programme
+2131,228,5,18603.038361613817,1,At risk / lost - win-back campaign
+2132,7,2,2592.6475806563926,3,New customers - onboarding offers
+2133,9,30,142537.44516116625,0,Champions - reward & upsell
+2134,21,13,396315.18541040283,0,Champions - reward & upsell
+2135,77,9,23363.00581946455,2,Regulars - loyalty programme
+2136,55,10,31263.40389432457,2,Regulars - loyalty programme
+2137,18,35,163374.2721745138,0,Champions - reward & upsell
+2138,47,8,19125.5545417195,2,Regulars - loyalty programme
+2139,262,2,5624.865196634752,1,At risk / lost - win-back campaign
+2140,20,19,93177.65581997408,0,Champions - reward & upsell
+2141,40,32,125144.13688684978,0,Champions - reward & upsell
+2142,14,12,353484.0776643285,0,Champions - reward & upsell
+2143,23,16,98974.73782869648,0,Champions - reward & upsell
+2144,223,3,10669.15139817397,1,At risk / lost - win-back campaign
+2145,50,10,26435.550333086623,2,Regulars - loyalty programme
+2146,60,5,10731.983064984564,2,Regulars - loyalty programme
+2147,5,25,136513.21034632777,0,Champions - reward & upsell
+2148,5,24,109477.1235347069,0,Champions - reward & upsell
+2149,56,10,28239.61886924701,2,Regulars - loyalty programme
+2150,254,3,7871.263362231835,1,At risk / lost - win-back campaign
+2151,224,5,11924.22994946568,1,At risk / lost - win-back campaign
+2152,10,32,137880.12786609752,0,Champions - reward & upsell
+2153,30,2,3886.9981178174694,3,New customers - onboarding offers
+2154,259,4,11929.730993418425,1,At risk / lost - win-back campaign
+2155,29,5,15470.454681801362,2,Regulars - loyalty programme
+2156,7,1,5673.553209959571,3,New customers - onboarding offers
+2157,262,1,2631.7829574158386,1,At risk / lost - win-back campaign
+2158,13,1,2082.6648153896663,3,New customers - onboarding offers
+2159,293,4,8571.134495606266,1,At risk / lost - win-back campaign
+2160,260,4,12625.361390778486,1,At risk / lost - win-back campaign
+2161,338,2,5371.002650963161,1,At risk / lost - win-back campaign
+2162,34,20,90253.89561649376,0,Champions - reward & upsell
+2163,28,32,178583.79251559955,0,Champions - reward & upsell
+2164,8,18,105843.16028738247,0,Champions - reward & upsell
+2165,264,4,11283.72919138631,1,At risk / lost - win-back campaign
+2166,234,4,12302.511438673346,1,At risk / lost - win-back campaign
+2167,23,1,3153.2640936243674,3,New customers - onboarding offers
+2168,2,2,6410.336999291924,3,New customers - onboarding offers
+2169,244,3,7906.432514153278,1,At risk / lost - win-back campaign
+2170,263,2,5910.78637833217,1,At risk / lost - win-back campaign
+2171,11,2,3806.084151410146,3,New customers - onboarding offers
+2172,27,6,23596.496721771844,2,Regulars - loyalty programme
+2173,245,4,10877.90696757039,1,At risk / lost - win-back campaign
+2174,299,2,5519.039222817191,1,At risk / lost - win-back campaign
+2175,38,7,21766.422105820086,2,Regulars - loyalty programme
+2176,218,3,4304.67654866326,1,At risk / lost - win-back campaign
+2177,23,7,141263.5878844106,0,Champions - reward & upsell
+2178,6,33,147185.1449198108,0,Champions - reward & upsell
+2179,329,1,4087.542901437594,1,At risk / lost - win-back campaign
+2180,3,20,76367.32908111616,0,Champions - reward & upsell
+2181,32,1,1950.9477799249248,3,New customers - onboarding offers
+2182,22,9,21925.973075826863,2,Regulars - loyalty programme
+2183,49,7,19602.019370359725,2,Regulars - loyalty programme
+2184,8,2,4179.145018924642,3,New customers - onboarding offers
+2185,234,5,15579.230219588095,1,At risk / lost - win-back campaign
+2186,4,2,3768.7312595402705,3,New customers - onboarding offers
+2187,67,6,23027.385383428424,2,Regulars - loyalty programme
+2188,7,1,2002.1251877300822,3,New customers - onboarding offers
+2189,8,1,2260.8123636896094,3,New customers - onboarding offers
+2190,1,19,69049.90493448547,0,Champions - reward & upsell
+2191,12,10,22175.388636506468,2,Regulars - loyalty programme
+2192,11,11,346063.555980323,0,Champions - reward & upsell
+2193,7,2,3357.4462514573024,3,New customers - onboarding offers
+2194,285,5,14463.246253793617,1,At risk / lost - win-back campaign
+2195,292,2,6535.906314992718,1,At risk / lost - win-back campaign
+2196,10,39,162117.25866166299,0,Champions - reward & upsell
+2197,74,4,12563.236993925006,1,At risk / lost - win-back campaign
+2198,83,8,28483.338509867714,2,Regulars - loyalty programme
+2199,27,1,1484.6029724218217,3,New customers - onboarding offers
+2200,19,2,5633.995482805562,3,New customers - onboarding offers
+2201,37,5,13170.535973408092,2,Regulars - loyalty programme
+2202,13,9,25321.385470385856,2,Regulars - loyalty programme
+2203,2,9,19674.55253929175,2,Regulars - loyalty programme
+2204,38,7,19682.41545351481,2,Regulars - loyalty programme
+2205,319,1,7603.784998646662,1,At risk / lost - win-back campaign
+2206,229,3,10482.567426008587,1,At risk / lost - win-back campaign
+2207,286,5,16752.26030339708,1,At risk / lost - win-back campaign
+2208,158,5,13355.421234585912,1,At risk / lost - win-back campaign
+2209,2,39,183108.4980024786,0,Champions - reward & upsell
+2210,65,7,16029.757239013503,2,Regulars - loyalty programme
+2211,65,5,15793.826762273515,2,Regulars - loyalty programme
+2212,39,23,96857.93401864349,0,Champions - reward & upsell
+2213,32,1,7344.456006069411,3,New customers - onboarding offers
+2214,43,5,9314.201451431552,2,Regulars - loyalty programme
+2215,11,8,18142.337034416112,2,Regulars - loyalty programme
+2216,2,2,14012.238876779978,3,New customers - onboarding offers
+2217,232,3,9791.934976985507,1,At risk / lost - win-back campaign
+2218,5,21,83876.52747941639,0,Champions - reward & upsell
+2219,4,39,192853.6217667205,0,Champions - reward & upsell
+2220,22,11,30495.086689465017,2,Regulars - loyalty programme
+2221,15,36,153166.04707835303,0,Champions - reward & upsell
+2222,12,34,168589.00859232398,0,Champions - reward & upsell
+2223,230,2,5766.904297462129,1,At risk / lost - win-back campaign
+2224,223,3,8177.422394419208,1,At risk / lost - win-back campaign
+2225,39,10,29186.84072985816,2,Regulars - loyalty programme
+2226,241,1,3237.6498919914675,1,At risk / lost - win-back campaign
+2227,68,5,14111.737656149628,2,Regulars - loyalty programme
+2228,221,5,15626.715694224044,1,At risk / lost - win-back campaign
+2229,1,23,95192.99967461663,0,Champions - reward & upsell
+2230,5,38,167951.06435205377,0,Champions - reward & upsell
+2231,11,6,13881.999440329246,2,Regulars - loyalty programme
+2232,7,2,3356.9207642886477,3,New customers - onboarding offers
+2233,17,1,2920.4453560189027,3,New customers - onboarding offers
+2234,4,1,3795.920359606147,3,New customers - onboarding offers
+2235,7,17,78055.95343253862,0,Champions - reward & upsell
+2236,10,1,3431.2838599820166,3,New customers - onboarding offers
+2237,49,4,9320.066254956273,2,Regulars - loyalty programme
+2238,20,5,11168.355456447964,2,Regulars - loyalty programme
+2239,44,11,23691.591287977786,2,Regulars - loyalty programme
+2240,17,28,110265.63240721868,0,Champions - reward & upsell
+2241,118,7,17214.12901726795,2,Regulars - loyalty programme
+2242,222,5,11841.726692608183,1,At risk / lost - win-back campaign
+2243,11,8,24873.262583125223,2,Regulars - loyalty programme
+2244,222,4,14109.877691048812,1,At risk / lost - win-back campaign
+2245,22,37,155927.5589017199,0,Champions - reward & upsell
+2246,217,5,13905.173985350943,1,At risk / lost - win-back campaign
+2247,24,11,36743.3978859902,2,Regulars - loyalty programme
+2248,31,6,14654.075754619837,2,Regulars - loyalty programme
+2249,8,1,2229.5154252207744,3,New customers - onboarding offers
+2250,11,9,26237.91830053347,2,Regulars - loyalty programme
+2251,90,10,23809.376933624306,2,Regulars - loyalty programme
+2252,253,4,7702.410460540024,1,At risk / lost - win-back campaign
+2253,64,10,31377.99768456564,2,Regulars - loyalty programme
+2254,219,2,10823.695597275826,1,At risk / lost - win-back campaign
+2255,2,1,1970.0964137472793,3,New customers - onboarding offers
+2256,229,3,7618.076867179151,1,At risk / lost - win-back campaign
+2257,12,1,3992.487020110193,3,New customers - onboarding offers
+2258,8,5,178903.00776213635,0,Champions - reward & upsell
+2259,41,9,27587.166955336063,2,Regulars - loyalty programme
+2260,277,3,6058.502347313174,1,At risk / lost - win-back campaign
+2261,2,8,19973.06862763995,2,Regulars - loyalty programme
+2262,269,5,13955.695064913249,1,At risk / lost - win-back campaign
+2263,13,7,18445.713091899477,2,Regulars - loyalty programme
+2264,27,1,1527.2781289386812,3,New customers - onboarding offers
+2265,56,11,27489.695129203126,2,Regulars - loyalty programme
+2266,62,5,16387.874974792147,2,Regulars - loyalty programme
+2267,5,9,20709.2608178,2,Regulars - loyalty programme
+2268,244,4,16118.929144377182,1,At risk / lost - win-back campaign
+2269,3,2,6053.962866243597,3,New customers - onboarding offers
+2270,33,11,31798.345712068975,2,Regulars - loyalty programme
+2271,30,1,1907.8112977831242,3,New customers - onboarding offers
+2272,24,1,2825.938857807289,3,New customers - onboarding offers
+2273,17,38,145649.24532885,0,Champions - reward & upsell
+2274,65,11,26787.164357892816,2,Regulars - loyalty programme
+2275,3,32,123272.27607607456,0,Champions - reward & upsell
+2276,10,11,30308.25307720891,2,Regulars - loyalty programme
+2277,44,4,8802.242945883754,2,Regulars - loyalty programme
+2278,302,1,2495.347901097551,1,At risk / lost - win-back campaign
+2279,36,11,30066.849465450694,2,Regulars - loyalty programme
+2280,222,3,4796.649446793871,1,At risk / lost - win-back campaign
+2281,216,1,933.8395809248534,1,At risk / lost - win-back campaign
+2282,2,2,4667.6592520197755,3,New customers - onboarding offers
+2283,4,8,267229.62911952,0,Champions - reward & upsell
+2284,34,7,22612.503657859274,2,Regulars - loyalty programme
+2285,245,3,11744.997183896832,1,At risk / lost - win-back campaign
+2286,14,4,13283.764586974556,2,Regulars - loyalty programme
+2287,12,10,33172.40482558044,2,Regulars - loyalty programme
+2288,10,35,154588.8959556867,0,Champions - reward & upsell
+2289,25,1,1634.8734337678254,3,New customers - onboarding offers
+2290,12,2,4609.396712823156,3,New customers - onboarding offers
+2291,19,2,3208.639891463049,3,New customers - onboarding offers
+2292,2,4,10065.279207624353,3,New customers - onboarding offers
+2293,15,6,16280.476871674457,2,Regulars - loyalty programme
+2294,285,2,3475.774785906207,1,At risk / lost - win-back campaign
+2295,20,5,17038.71723574958,2,Regulars - loyalty programme
+2296,8,8,157952.90584091615,0,Champions - reward & upsell
+2297,26,11,44924.33722229287,2,Regulars - loyalty programme
+2298,49,5,16129.643497804565,2,Regulars - loyalty programme
+2299,3,2,9144.757867435974,3,New customers - onboarding offers
+2300,159,10,21667.11721907625,2,Regulars - loyalty programme
+2301,21,11,299911.5183776286,0,Champions - reward & upsell
+2302,1,31,167328.5069807332,0,Champions - reward & upsell
+2303,65,4,7527.123552717307,1,At risk / lost - win-back campaign
+2304,244,2,4058.7247898467003,1,At risk / lost - win-back campaign
+2305,241,2,6443.417094931111,1,At risk / lost - win-back campaign
+2306,4,11,26809.5731119007,2,Regulars - loyalty programme
+2307,17,10,28255.432428030334,2,Regulars - loyalty programme
+2308,16,1,2239.3826580475347,3,New customers - onboarding offers
+2309,13,1,1706.3805642316038,3,New customers - onboarding offers
+2310,17,9,200241.9868312864,0,Champions - reward & upsell
+2311,8,29,121965.1797779729,0,Champions - reward & upsell
+2312,6,25,94085.03996625199,0,Champions - reward & upsell
+2313,1,1,1142.2530843336488,3,New customers - onboarding offers
+2314,14,10,17533.446600268268,2,Regulars - loyalty programme
+2315,245,1,1843.5906501085592,1,At risk / lost - win-back campaign
+2316,11,2,6189.31826089055,3,New customers - onboarding offers
+2317,259,4,16513.235656277393,1,At risk / lost - win-back campaign
+2318,12,1,3374.5581025073348,3,New customers - onboarding offers
+2319,8,10,22242.542009390007,2,Regulars - loyalty programme
+2320,21,10,29501.27188302306,2,Regulars - loyalty programme
+2321,24,2,7586.198859473076,3,New customers - onboarding offers
+2322,5,4,16591.226584129596,2,Regulars - loyalty programme
+2323,253,1,3529.2233252739784,1,At risk / lost - win-back campaign
+2324,262,4,13832.659045676104,1,At risk / lost - win-back campaign
+2325,228,2,5349.77258052322,1,At risk / lost - win-back campaign
+2326,12,2,7228.225161516284,3,New customers - onboarding offers
+2327,9,25,117539.55985820561,0,Champions - reward & upsell
+2328,38,9,23653.75063697574,2,Regulars - loyalty programme
+2329,24,25,155441.64347010307,0,Champions - reward & upsell
+2330,227,5,15904.014962638905,1,At risk / lost - win-back campaign
+2331,248,1,2103.1716333654686,1,At risk / lost - win-back campaign
+2332,11,10,33906.69887400184,2,Regulars - loyalty programme
+2333,20,2,5691.216547202732,3,New customers - onboarding offers
+2334,38,9,24701.517396679228,2,Regulars - loyalty programme
+2335,75,8,229081.64818920393,0,Champions - reward & upsell
+2336,8,6,14628.484791132072,2,Regulars - loyalty programme
+2337,59,9,28537.79336444871,2,Regulars - loyalty programme
+2338,216,4,10618.70025754469,1,At risk / lost - win-back campaign
+2339,6,1,2372.922250532517,3,New customers - onboarding offers
+2340,232,2,4488.776748996283,1,At risk / lost - win-back campaign
+2341,117,6,12950.780807193147,1,At risk / lost - win-back campaign
+2342,11,1,5693.537670462789,3,New customers - onboarding offers
+2343,6,25,119950.41694282189,0,Champions - reward & upsell
+2344,7,7,24647.028081950375,2,Regulars - loyalty programme
+2345,4,1,2269.50303351747,3,New customers - onboarding offers
+2346,6,8,16794.377553512662,2,Regulars - loyalty programme
+2347,145,4,9612.791915776605,1,At risk / lost - win-back campaign
+2348,281,2,8299.441332610686,1,At risk / lost - win-back campaign
+2349,280,5,19128.96994475011,1,At risk / lost - win-back campaign
+2350,30,12,308303.3824878589,0,Champions - reward & upsell
+2351,49,7,15783.081820521038,2,Regulars - loyalty programme
+2352,2,5,12718.722414263564,2,Regulars - loyalty programme
+2353,21,14,347723.40571414935,0,Champions - reward & upsell
+2354,1,11,33131.314338260876,0,Champions - reward & upsell
+2355,59,5,146366.1805572404,2,Regulars - loyalty programme
+2356,46,23,103267.2570017458,0,Champions - reward & upsell
+2357,5,1,1700.7118461753425,3,New customers - onboarding offers
+2358,31,6,17257.59096007472,2,Regulars - loyalty programme
+2359,110,4,8542.643675345495,1,At risk / lost - win-back campaign
+2360,33,11,35310.18735138002,2,Regulars - loyalty programme
+2361,4,6,13255.568108902613,2,Regulars - loyalty programme
+2362,33,1,1164.3786239216163,3,New customers - onboarding offers
+2363,82,12,320866.11307003675,0,Champions - reward & upsell
+2364,40,32,147910.05770772544,0,Champions - reward & upsell
+2365,5,1,2523.3162563429364,3,New customers - onboarding offers
+2366,106,5,15078.950238558584,1,At risk / lost - win-back campaign
+2367,42,9,27789.69683873141,2,Regulars - loyalty programme
+2368,236,5,14651.85349920953,1,At risk / lost - win-back campaign
+2369,5,2,12344.07029328397,3,New customers - onboarding offers
+2370,265,5,11687.390671272711,1,At risk / lost - win-back campaign
+2371,49,4,14409.99221718369,2,Regulars - loyalty programme
+2372,355,1,2174.14742489889,1,At risk / lost - win-back campaign
+2373,251,3,6143.394728120432,1,At risk / lost - win-back campaign
+2374,358,1,2337.937552496476,1,At risk / lost - win-back campaign
+2375,216,5,9530.690776610578,1,At risk / lost - win-back campaign
+2376,17,6,16734.609035382502,2,Regulars - loyalty programme
+2377,18,11,22118.40238210983,2,Regulars - loyalty programme
+2378,18,16,76552.38128353913,0,Champions - reward & upsell
+2379,221,5,16458.48992052472,1,At risk / lost - win-back campaign
+2380,28,5,11717.894476263264,2,Regulars - loyalty programme
+2381,33,1,8211.003801166855,3,New customers - onboarding offers
+2382,7,2,5082.225260842388,3,New customers - onboarding offers
+2383,242,1,2564.2780119610393,1,At risk / lost - win-back campaign
+2384,21,4,15458.063959831477,2,Regulars - loyalty programme
+2385,330,1,2450.9343318452193,1,At risk / lost - win-back campaign
+2386,276,3,14253.016393064518,1,At risk / lost - win-back campaign
+2387,6,23,93540.60607490073,0,Champions - reward & upsell
+2388,93,5,18454.368807366205,2,Regulars - loyalty programme
+2389,21,1,4999.503302448358,3,New customers - onboarding offers
+2390,2,2,5399.728617742492,3,New customers - onboarding offers
+2391,219,5,15578.718086531448,1,At risk / lost - win-back campaign
+2392,29,8,31054.267731954304,2,Regulars - loyalty programme
+2393,155,5,18047.595916797014,1,At risk / lost - win-back campaign
+2394,18,2,6820.6534823606835,3,New customers - onboarding offers
+2395,231,4,9540.000706430854,1,At risk / lost - win-back campaign
+2396,216,4,15461.704018533228,1,At risk / lost - win-back campaign
+2397,91,7,27629.414760878655,2,Regulars - loyalty programme
+2398,19,9,31665.80293871145,2,Regulars - loyalty programme
+2399,39,4,11474.338941989005,2,Regulars - loyalty programme
+2400,105,5,14459.866501405086,1,At risk / lost - win-back campaign
+2401,50,6,18484.984818126763,2,Regulars - loyalty programme
+2402,354,1,1811.0529849620548,1,At risk / lost - win-back campaign
+2403,290,4,8977.910454457095,1,At risk / lost - win-back campaign
+2404,8,20,90557.02725938868,0,Champions - reward & upsell
+2405,114,7,24145.392318466504,2,Regulars - loyalty programme
+2406,256,4,11078.974506938022,1,At risk / lost - win-back campaign
+2407,28,8,20296.111355374513,2,Regulars - loyalty programme
+2408,11,9,27868.39221124047,2,Regulars - loyalty programme
+2409,3,12,433859.22720851947,0,Champions - reward & upsell
+2410,238,5,7999.209535335775,1,At risk / lost - win-back campaign
+2411,4,19,98413.52440071358,0,Champions - reward & upsell
+2412,34,10,21618.323860382287,2,Regulars - loyalty programme
+2413,4,22,98943.70436944427,0,Champions - reward & upsell
+2414,47,7,24288.750823174232,2,Regulars - loyalty programme
+2415,13,12,321704.5059949999,0,Champions - reward & upsell
+2416,15,1,2057.853086676075,3,New customers - onboarding offers
+2417,5,4,8246.946802728991,3,New customers - onboarding offers
+2418,21,1,3220.527662271036,3,New customers - onboarding offers
+2419,227,3,9005.81787712315,1,At risk / lost - win-back campaign
+2420,216,4,9366.718037297625,1,At risk / lost - win-back campaign
+2421,156,4,12198.637674453548,1,At risk / lost - win-back campaign
+2422,9,8,18180.606015973048,2,Regulars - loyalty programme
+2423,7,2,7506.719608983554,3,New customers - onboarding offers
+2424,7,23,97144.01453403627,0,Champions - reward & upsell
+2425,70,37,167181.2758160922,0,Champions - reward & upsell
+2426,28,6,15946.182914798215,2,Regulars - loyalty programme
+2427,77,11,37448.57959084464,2,Regulars - loyalty programme
+2428,56,9,219891.61784403736,0,Champions - reward & upsell
+2429,243,5,13034.619938449385,1,At risk / lost - win-back campaign
+2430,16,7,27510.62406569541,2,Regulars - loyalty programme
+2431,234,5,14396.661092058162,1,At risk / lost - win-back campaign
+2432,326,1,2110.1592881628258,1,At risk / lost - win-back campaign
+2433,8,2,11912.767933457057,3,New customers - onboarding offers
+2434,15,2,3538.086163456894,3,New customers - onboarding offers
+2435,323,1,4590.659370925311,1,At risk / lost - win-back campaign
+2436,73,7,19203.588806669377,2,Regulars - loyalty programme
+2437,38,6,23728.49763696894,2,Regulars - loyalty programme
+2438,318,1,3403.356947596591,1,At risk / lost - win-back campaign
+2439,285,2,8765.92460737947,1,At risk / lost - win-back campaign
+2440,230,5,12350.547073936883,1,At risk / lost - win-back campaign
+2441,25,1,4314.2789522737885,3,New customers - onboarding offers
+2442,16,34,146380.8115693904,0,Champions - reward & upsell
+2443,19,2,3612.726537870957,3,New customers - onboarding offers
+2444,39,8,18212.195988986896,2,Regulars - loyalty programme
+2445,228,3,7213.6086051781795,1,At risk / lost - win-back campaign
+2446,18,2,2966.1492706027407,3,New customers - onboarding offers
+2447,5,14,324820.8386653903,0,Champions - reward & upsell
+2448,15,9,28806.041212988363,2,Regulars - loyalty programme
+2449,28,2,9862.738826335873,3,New customers - onboarding offers
+2450,28,4,9848.33664567559,2,Regulars - loyalty programme
+2451,255,4,12083.129665509181,1,At risk / lost - win-back campaign
+2452,216,1,5702.62663556434,1,At risk / lost - win-back campaign
+2453,6,9,25845.092169133157,2,Regulars - loyalty programme
+2454,9,6,22076.40187903659,2,Regulars - loyalty programme
+2455,231,4,10407.34473402476,1,At risk / lost - win-back campaign
+2456,13,28,122200.6890322065,0,Champions - reward & upsell
+2457,243,5,18752.789565625,1,At risk / lost - win-back campaign
+2458,14,2,6354.402854140304,3,New customers - onboarding offers
+2459,31,1,5538.820959821749,3,New customers - onboarding offers
+2460,64,11,34257.24116661693,2,Regulars - loyalty programme
+2461,13,24,104603.91332030272,0,Champions - reward & upsell
+2462,40,6,11357.645103949884,2,Regulars - loyalty programme
+2463,8,1,2315.5051304160475,3,New customers - onboarding offers
+2464,30,11,32220.646018710075,2,Regulars - loyalty programme
+2465,3,2,4441.035367262909,3,New customers - onboarding offers
+2466,10,2,6631.3463974600445,3,New customers - onboarding offers
+2467,20,2,7561.127925942107,3,New customers - onboarding offers
+2468,7,4,9424.541988851519,3,New customers - onboarding offers
+2469,261,3,8906.760832525244,1,At risk / lost - win-back campaign
+2470,4,2,3115.751520736947,3,New customers - onboarding offers
+2471,28,8,17090.541860536356,2,Regulars - loyalty programme
+2472,39,4,12409.575596598166,2,Regulars - loyalty programme
+2473,5,35,127907.66004464615,0,Champions - reward & upsell
+2474,1,6,144232.38188581233,0,Champions - reward & upsell
+2475,246,3,7278.873450547267,1,At risk / lost - win-back campaign
+2476,11,20,91903.45753729132,0,Champions - reward & upsell
+2477,28,10,26903.591449911062,2,Regulars - loyalty programme
+2478,23,8,20638.75293732438,2,Regulars - loyalty programme
+2479,258,5,13545.8620619697,1,At risk / lost - win-back campaign
+2480,38,10,355881.3008909041,0,Champions - reward & upsell
+2481,277,2,4613.216065663773,1,At risk / lost - win-back campaign
+2482,26,20,81964.05847290577,0,Champions - reward & upsell
+2483,253,1,1469.7183393736875,1,At risk / lost - win-back campaign
+2484,22,24,105092.74787390119,0,Champions - reward & upsell
+2485,217,2,4607.527343081113,1,At risk / lost - win-back campaign
+2486,78,5,190824.60779675617,2,Regulars - loyalty programme
+2487,15,2,3086.997624866127,3,New customers - onboarding offers
+2488,324,1,1192.1232399007301,1,At risk / lost - win-back campaign
+2489,3,34,164716.19671999683,0,Champions - reward & upsell
+2490,3,15,66451.27055049314,0,Champions - reward & upsell
+2491,220,5,19188.003181254,1,At risk / lost - win-back campaign
+2492,1,9,15884.074893056075,2,Regulars - loyalty programme
+2493,5,29,148526.65837476173,0,Champions - reward & upsell
+2494,313,1,7532.343369838002,1,At risk / lost - win-back campaign
+2495,16,21,95705.94640342297,0,Champions - reward & upsell
+2496,242,3,8348.402863260062,1,At risk / lost - win-back campaign
+2497,8,37,212110.75923790777,0,Champions - reward & upsell
+2498,75,7,20390.463494105716,2,Regulars - loyalty programme
+2499,29,2,2987.6027009046334,3,New customers - onboarding offers

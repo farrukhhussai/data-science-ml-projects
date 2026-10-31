@@ -1,0 +1,3 @@
+opencv-python>=4.5,<5
+numpy
+tensorflow  # only for train_utkface_cnn.py
