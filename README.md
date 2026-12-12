@@ -37,4 +37,4 @@ Projects 02, 03 and 06 accept public Kaggle/UCI CSVs through `--csv` and fall ba
 
 ## Contact
 
-📧 f4farrukhhussain@gmail.com · 🌐 [Portfolio](https://farrukhhussai.github.io/farrukhhussain.github.io/)
+📧 f4farrukhhussain@gmail.com · 🌐 [Portfolio](https://farrukhhussai.github.io/)
